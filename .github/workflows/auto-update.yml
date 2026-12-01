@@ -1,0 +1,81 @@
+name: Cloud Data Auto-Updater
+
+on:
+  schedule:
+    # Ежедневно в 18:15 UTC (21:15 МСК / 22:15 Баку) — цены Steam, вишлист, библиотека, ачивки
+    - cron: '15 18 * * *'
+    # Каждые 6 часов (00:30, 06:30, 12:30, 18:30 UTC) — быстрое обновление прогресса и ачивок
+    - cron: '30 0,6,12 * * *'
+    # Каждое воскресенье в 04:00 UTC — полное обновление метаданных игр и фильмов
+    - cron: '0 4 * * 0'
+
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Что обновить вручную'
+        required: true
+        default: 'daily'
+        type: choice
+        options:
+          - daily
+          - prices
+          - games_full
+          - wishlist_full
+          - library
+          - progress
+          - movies_full
+          - all
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cloud-data-updater
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Determine mode
+        id: cfg
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 4 * * 0" ]; then
+            echo "mode=all" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "30 0,6,12 * * *" ]; then
+            echo "mode=progress" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=daily" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run Cloud Updater
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
+          UPDATE_MODE: ${{ steps.cfg.outputs.mode }}
+        run: node scripts/updater.mjs "${{ steps.cfg.outputs.mode }}"
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "Изменений в data/ нет — коммит не требуется."
+            exit 0
+          fi
+          git commit -m "🤖 Auto-update (${{ steps.cfg.outputs.mode }})"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin "${{ github.ref_name }}"
