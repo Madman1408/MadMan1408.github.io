@@ -1,6 +1,180 @@
 {
   "_metadata_": {
-    "lastUpdated": ""
+    "streamer": "MadMan1408",
+    "totalGames": 7,
+    "lastUpdated": "02.12.2026 03:39"
   },
-  "games": []
+  "games": [
+    {
+      "steamAppId": "730",
+      "title": "Counter-Strike 2",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_600x900_2x.jpg?t=1793054556",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_hero_2x.jpg?t=1793054556",
+      "overview": "Более двух десятилетий Counter-Strike служит примером первоклассной соревновательной игры, путь развития которой определяют миллионы игроков со всего мира. Теперь пришло время нового этапа — Counter-Strike 2.",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 2428.7,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "23.09.2026",
+        "lastPlayedTs": 1790152337,
+        "unlockedCount": 1,
+        "totalCount": 1,
+        "percent": 100,
+        "recentAchievements": [
+          {
+            "apiName": "PLAY_CS2",
+            "name": "Новое начало",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/730/f75dd04fa12445a8ec43be65fa16ff1b8d2bf82e.jpg",
+            "unlockTime": 1734044358
+          }
+        ]
+      }
+    },
+    {
+      "steamAppId": "570",
+      "title": "Dota 2",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/6cddc26cb124bd87d3fbacd58cd83ba33e4cb0e7/library_capsule_2x.jpg?t=1791407503",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/0e4a18e7b53d1d4d68bba65969919e6a85920b04/library_hero_2x.jpg?t=1791407503",
+      "overview": "Ежедневно миллионы игроков по всему миру сражаются от лица одного из более сотни героев Dota 2, и даже после тысячи часов в ней есть чему научиться. Благодаря регулярным обновлениям игра живёт своей жизнью: геймплей, возможности и герои постоянно преображаются.",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 425.8,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "31.12.2016",
+        "lastPlayedTs": 1483185302,
+        "unlockedCount": 0,
+        "totalCount": 0,
+        "percent": 0,
+        "recentAchievements": []
+      }
+    },
+    {
+      "steamAppId": "389570",
+      "title": "Mitos.is: The Game",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389570/085ab8c26232fb269a4aff70f50ad362c21392b6/library_capsule_2x.jpg?t=1793547161",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389570/library_hero_2x.jpg?t=1793547161",
+      "overview": "Погрузитесь в микроскопический мир Mitos.is! Ешь или будь съеденным—стани окончательной клеткой в этой увлекательной многопользовательской игре. Разнообразные режимы, ежедневные турниры, гильдии и снаряжение ждут вас! ЛУЧШАЯ игра 2015 года вернулась!",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 0.2,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "15.11.2015",
+        "lastPlayedTs": 1447589960,
+        "unlockedCount": 0,
+        "totalCount": 0,
+        "percent": 0,
+        "recentAchievements": []
+      }
+    },
+    {
+      "steamAppId": "38720",
+      "title": "RUSH",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38720/portrait.png?t=1779763336",
+      "backdrop": "",
+      "overview": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 0.2,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "11.10.2015",
+        "lastPlayedTs": 1444565259,
+        "unlockedCount": 1,
+        "totalCount": 25,
+        "percent": 4,
+        "recentAchievements": [
+          {
+            "apiName": "CompleteAllTutorial",
+            "name": "In the Right Direction",
+            "desc": "Complete all tutorial levels",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/38720/11e4b29cafc5e0ac5ecdd86acf7a7740ae48998c.jpg",
+            "unlockTime": 1444564988
+          }
+        ]
+      }
+    },
+    {
+      "steamAppId": "301520",
+      "title": "Robocraft",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/301520/library_600x900_2x.jpg?t=1737463288",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/301520/library_hero.jpg?t=1737463288",
+      "overview": "Создавайте сумасшедших, полностью адаптируемых боевых роботов, умеющих ездить, парить, ходить и летать, в бесплатной боевой игре Robocraft. Оснастите их оружием будущего, сядьте за руль и ведите свои создания на поле боя, чтобы сразиться с другими в сетевых боях!",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 1.5,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "11.02.2015",
+        "lastPlayedTs": 1423661468,
+        "unlockedCount": 0,
+        "totalCount": 43,
+        "percent": 0,
+        "recentAchievements": []
+      }
+    },
+    {
+      "steamAppId": "208090",
+      "title": "Loadout",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208090/portrait.png?t=1558742738",
+      "backdrop": "",
+      "overview": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 1.5,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "06.01.2015",
+        "lastPlayedTs": 1420531188,
+        "unlockedCount": 3,
+        "totalCount": 28,
+        "percent": 11,
+        "recentAchievements": [
+          {
+            "apiName": "achievement_20",
+            "name": "Damage Denied",
+            "desc": "Kill an enemy who has a damage boost in Annihilation.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208090/0a43e9b17289df09a7239de3ab942cb64859d8ef.jpg",
+            "unlockTime": 1420497493
+          },
+          {
+            "apiName": "achievement_27",
+            "name": "Certificate of Participation",
+            "desc": "Complete a match of any game type.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208090/4cd461f6fb02041a4ab142554aeff12a9fb53c8e.jpg",
+            "unlockTime": 1420496366
+          },
+          {
+            "apiName": "achievement_26",
+            "name": "This is my rifle…",
+            "desc": "Create your first gun.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/208090/4ead525b2965a59aa788c97b99dffd6c3a44ab8a.jpg",
+            "unlockTime": 1420495083
+          }
+        ]
+      }
+    },
+    {
+      "steamAppId": "304050",
+      "title": "Trove",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304050/cb9cc7bc4619e2e7357dbe0f99cc3398d7d101b3/library_capsule_2x.jpg?t=1788509356",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304050/9adb434eab62039622a17115876c2e7f72b2262f/library_hero_2x.jpg?t=1788509356",
+      "overview": "Grab your friends, hone your blades, and set off for an epic procedurally generated adventure in Trove! Battle the Shadow in realms filled with dungeons and items created by your fellow players. Whether hunting treasure or building realms of your own, it’s never been this good to be square!",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 0,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 0,
+        "totalCount": 0,
+        "percent": 0,
+        "recentAchievements": []
+      }
+    }
+  ]
 }
