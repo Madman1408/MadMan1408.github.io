@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "02.12.2026 03:39",
+    "lastUpdated": "03.12.2026 20:19",
     "isOnlineBtnVisible": true,
     "showRandomBtn": false,
     "randomExcludeStreamer": false,
@@ -38,7 +38,7 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "03.11.2025",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "isTop": true,
       "topRank": 2,
       "originalPrice": "",
@@ -71,7 +71,7 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "10.11.2025",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "isTop": true,
       "topRank": 1,
       "originalPrice": "$39,99 / 4 279 ₽ / 1 799 ₴ / 29 709 ₸",
@@ -104,9 +104,35 @@
       "burned": true,
       "isAuction": false,
       "dateWatched": "10.06.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 4.2,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 2,
+        "totalCount": 25,
+        "percent": 8,
+        "recentAchievements": [
+          {
+            "apiName": "ACH_WAAH",
+            "name": "Уа-уа-уааа",
+            "desc": "Хотелось бы мне сыграть на моем любимом инструменте, чтобы облегчить боль одиночества.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/48a5ad9ff0d25c1f692ce5fa32331659773e73c7.jpg",
+            "unlockTime": 1781093414
+          },
+          {
+            "apiName": "ACH_ETERNITY",
+            "name": "Залы вечности",
+            "desc": "Я прочел о залах вечности, в которых время стоит на месте.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/893850/b8fe42c2e4ad9c64075476346aacac434a80163b.jpg",
+            "unlockTime": 1781085155
+          }
+        ]
+      }
     },
     {
       "title": "The Midnight Walk",
@@ -135,9 +161,56 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "12.03.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 4.9,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 7,
+        "totalCount": 16,
+        "percent": 44,
+        "recentAchievements": [
+          {
+            "apiName": "BurnOut",
+            "name": "Burn Out",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2863640/3b156fd46b599f0c9e6d2a9b12df5b613b379ddb.jpg",
+            "unlockTime": 1773320002
+          },
+          {
+            "apiName": "TheTaleOfTheCraftsmansHeart",
+            "name": "The Tale Of The Craftsman's Heart",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2863640/d42675a35b951f9987d12432f592b42718b52ebd.jpg",
+            "unlockTime": 1773318083
+          },
+          {
+            "apiName": "TheTaleOfCoalhaven",
+            "name": "The Tale Of Coalhaven",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2863640/36e170b039201ddc33c7823d53499a8fe29462ac.jpg",
+            "unlockTime": 1773314371
+          },
+          {
+            "apiName": "TheTaleOfTheLoathsomeMolgrim",
+            "name": "The Tale Of The Loathsome Molgrim",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2863640/664600812fcbfb5479dfe1be3293728b3545c4e4.jpg",
+            "unlockTime": 1772113372
+          },
+          {
+            "apiName": "ShadowWork",
+            "name": "Shadow Work",
+            "desc": "Rest in darkness for a minute.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2863640/dc759f9c1e8f4cd201fd78ca1c1c764dfc1ab9b0.jpg",
+            "unlockTime": 1772111518
+          }
+        ]
+      }
     },
     {
       "title": "REANIMAL",
@@ -166,9 +239,56 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "13.03.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 5,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 9,
+        "totalCount": 41,
+        "percent": 22,
+        "recentAchievements": [
+          {
+            "apiName": "CompleteWar",
+            "name": "Вот и сказочке конец",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2129530/73a930e6beada06ffc87589ec58ea6fd41032bf4.jpg",
+            "unlockTime": 1773429035
+          },
+          {
+            "apiName": "ReachWar",
+            "name": "В бездну",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2129530/9e4e59ada2ddfa876f33d3953a6aca4f69ab47cd.jpg",
+            "unlockTime": 1773426144
+          },
+          {
+            "apiName": "CompleteOrphanage",
+            "name": "Счастливые дни",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2129530/6017545a3555bb6667b824ac1157e149f5f53013.jpg",
+            "unlockTime": 1773424010
+          },
+          {
+            "apiName": "ReachSandCity",
+            "name": "Это ловушка!",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2129530/7eddab7c6c223256ce1d99b6dae9625715c69fdc.jpg",
+            "unlockTime": 1773422251
+          },
+          {
+            "apiName": "KillTheKing",
+            "name": "Да здравствует король",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2129530/5a52289eb94cbac4ca78feb5aa40fe59ed1527af.jpg",
+            "unlockTime": 1773421679
+          }
+        ]
+      }
     },
     {
       "title": "Shady Part of Me",
@@ -197,9 +317,56 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "20.03.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 6.7,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 8,
+        "totalCount": 16,
+        "percent": 50,
+        "recentAchievements": [
+          {
+            "apiName": "SPOM_CHAPTER_THREE",
+            "name": "Моя цель",
+            "desc": "Пройди действие 3.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1116580/1b0f7450541757e3df62a78d932822339310a322.jpg",
+            "unlockTime": 1774015465
+          },
+          {
+            "apiName": "SPOM_END",
+            "name": "Я",
+            "desc": "Заверши историю.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1116580/83b1187d5341cf7c3dcb3bd76d5f40ed60be99f6.jpg",
+            "unlockTime": 1774015465
+          },
+          {
+            "apiName": "SPOM_CHAPTER_TWO",
+            "name": "Моя вина",
+            "desc": "Пройди действие 2.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1116580/be0f86a2838783ae4122278123bf2987df1157a0.jpg",
+            "unlockTime": 1774005276
+          },
+          {
+            "apiName": "SPOM_SWAPPER",
+            "name": "Куда она делась?",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1116580/f98dc5b3b3eb1ff9b4940a286e4d53f37303b505.jpg",
+            "unlockTime": 1774003893
+          },
+          {
+            "apiName": "SPOM_BREATHE",
+            "name": "Дыши",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1116580/0bb472ea68500adcd307c76742238aab3db4d925.jpg",
+            "unlockTime": 1774003125
+          }
+        ]
+      }
     },
     {
       "title": "Layers of Fear (2016)",
@@ -213,7 +380,7 @@
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/library_600x900_2x.jpg?t=1771008004",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/page_bg_raw.jpg?t=1771008004",
       "steamAppId": "391720",
-      "price": "$1,25 / ~103 ₽ / 27 ₴ / 265 ₸",
+      "price": "$1,25 / ~104 ₽ / 27 ₴ / 265 ₸",
       "isFree": "false",
       "metacriticScore": "73",
       "metacriticUrl": "https://www.metacritic.com/game/pc/layers-of-fear?ftag=MCD-06-10aaa1f",
@@ -228,8 +395,8 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "23.03.2026",
-      "datePriceUpdated": "02.12.2026",
-      "originalPrice": "$12,59 / ~1 037 ₽ / 279 ₴ / 2 650 ₸",
+      "datePriceUpdated": "03.12.2026",
+      "originalPrice": "$12,59 / ~1 045 ₽ / 279 ₴ / 2 650 ₸",
       "discountPercent": 90
     },
     {
@@ -259,9 +426,56 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "06.06.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "$44,98 / 4 228 ₽ / 1 884 ₴ / 21 780 ₸",
-      "discountPercent": 22
+      "discountPercent": 22,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 37.7,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 35,
+        "totalCount": 55,
+        "percent": 64,
+        "recentAchievements": [
+          {
+            "apiName": "THE_END",
+            "name": "Конец",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1903340/b3ea2c44ab6c5642b220f7dc4ae9075c8a70b3f1.jpg",
+            "unlockTime": 1780741038
+          },
+          {
+            "apiName": "MONOCO_RELATIONSHIP",
+            "name": "Моноко",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1903340/5d4466b191a4ed2e6b4cfad99c779af1204656b9.jpg",
+            "unlockTime": 1780737078
+          },
+          {
+            "apiName": "LUNE_RELATIONSHIP",
+            "name": "Люнэ",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1903340/ca54953f344217aa28e194a8c4fde06a350c9ac2.jpg",
+            "unlockTime": 1780574948
+          },
+          {
+            "apiName": "ESQUIE_RELATIONSHIP",
+            "name": "Эскье",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1903340/7abf7d53cda264d4d9e3cf7292dc2c3e9ebc4997.jpg",
+            "unlockTime": 1780573281
+          },
+          {
+            "apiName": "SCIEL_RELATIONSHIP",
+            "name": "Сиэль",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1903340/6ec9df1d5971eb2b9fd2f38069dc383b367c4ebf.jpg",
+            "unlockTime": 1780572843
+          }
+        ]
+      }
     },
     {
       "title": "Cult of the Lamb",
@@ -290,9 +504,56 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "23.06.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 48.4,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 32,
+        "totalCount": 57,
+        "percent": 56,
+        "recentAchievements": [
+          {
+            "apiName": "KILL_BOSS_5",
+            "name": "Не творю зла",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1313140/5cd2c5cc8f657cb8e1867d0b99ce7f9c661d847f.jpg",
+            "unlockTime": 1773567094
+          },
+          {
+            "apiName": "BEAT_YNGYA",
+            "name": "Избавление от гнили",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1313140/65a2adb106a5bc1e12be3c362e5fea0cf5f3770b.jpg",
+            "unlockTime": 1769886488
+          },
+          {
+            "apiName": "BEAT_WOLF",
+            "name": "Волков бояться — в лес не ходить",
+            "desc": "Победить Мархосиаса.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1313140/6ace8080b7eacdbb92be7f63d99085667abb23cf.jpg",
+            "unlockTime": 1769881697
+          },
+          {
+            "apiName": "666_GOLD",
+            "name": "Накопление богатств",
+            "desc": "Собрать 666 монет.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1313140/0b5de5bc2327c1a9771a2aba0654c950d8c80b77.jpg",
+            "unlockTime": 1769845927
+          },
+          {
+            "apiName": "BEAT_EXECUTIONER",
+            "name": "Взмах топора",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1313140/0a845c330666b6493ecaa94bfdecca104ea0ca90.jpg",
+            "unlockTime": 1769695474
+          }
+        ]
+      }
     },
     {
       "title": "DARK SOULS™ III",
@@ -321,9 +582,56 @@
       "burned": true,
       "isAuction": false,
       "dateWatched": "25.06.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "$49,99 / 2 399 ₽ / 990 ₴ / 17 999 ₸",
-      "discountPercent": 50
+      "discountPercent": 50,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 13.6,
+        "playtime2WeeksHours": 2,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 8,
+        "totalCount": 43,
+        "percent": 19,
+        "recentAchievements": [
+          {
+            "apiName": "ACH30",
+            "name": "Знаток кристальных чар",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/374320/3dcfceacf7115d14fc97220eb86cc44dd448949a.jpg",
+            "unlockTime": 1795516084
+          },
+          {
+            "apiName": "ACH23",
+            "name": "Ковенант: Сторожевые псы Фаррона",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/374320/b97795c0db4298b7c2481f387b70a1d54c0d7383.jpg",
+            "unlockTime": 1793191528
+          },
+          {
+            "apiName": "ACH17",
+            "name": "Ковенант: Воины Солнца",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/374320/67eecf8242172b1dd1adc91b49924a6dbec0ab4b.jpg",
+            "unlockTime": 1791284572
+          },
+          {
+            "apiName": "ACH29",
+            "name": "Проклятое Великое древо",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/374320/2f63f292019ee49123c5193eb445ac749feb81d1.jpg",
+            "unlockTime": 1782384834
+          },
+          {
+            "apiName": "ACH28",
+            "name": "Вордт из Холодной долины",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/374320/d272b306ed9f471cbff9aaca290a74a4a468d9d7.jpg",
+            "unlockTime": 1782380237
+          }
+        ]
+      }
     },
     {
       "title": "The Evil Within",
@@ -337,7 +645,7 @@
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/library_600x900_2x.jpg?t=1750783780",
       "backdrop": "https://store.akamai.steamstatic.com/images/storepagebackground/app/268050?t=1750783780",
       "steamAppId": "268050",
-      "price": "$19,99 / ~1 646 ₽ / 520 ₴ / 6 710 ₸",
+      "price": "$19,99 / ~1 660 ₽ / 520 ₴ / 6 710 ₸",
       "isFree": "false",
       "metacriticScore": "68",
       "metacriticUrl": "https://www.metacritic.com/game/pc/the-evil-within?ftag=MCD-06-10aaa1f",
@@ -352,9 +660,56 @@
       "burned": true,
       "isAuction": false,
       "dateWatched": "08.07.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 7.6,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 6,
+        "totalCount": 71,
+        "percent": 8,
+        "recentAchievements": [
+          {
+            "apiName": "ach_2",
+            "name": "Двое на двое",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268050/fd2c821b37c6a26d7c9f227cd6401e62ac47f988.jpg",
+            "unlockTime": 1783513258
+          },
+          {
+            "apiName": "ach_3",
+            "name": "Что в черном ящике?",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268050/cf6467fa345e82524545729c543c7a75e756937e.jpg",
+            "unlockTime": 1783513258
+          },
+          {
+            "apiName": "ach_1",
+            "name": "Пламя страсти",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268050/03c3fdcf104ce1c76bdb30eb3a8b2147991f1161.jpg",
+            "unlockTime": 1783502471
+          },
+          {
+            "apiName": "ach_22",
+            "name": "Горы трупов",
+            "desc": "Убейте 30 противников.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268050/1c7cba64f4ef059ce3c1e9323017d039756de5b6.jpg",
+            "unlockTime": 1783499941
+          },
+          {
+            "apiName": "ach_33",
+            "name": "Второй дом",
+            "desc": "Все эти видения в лечебнице... Почему именно здесь? Почему именно сейчас? (Эпизод 4)",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/268050/e6a2be1f9ac6f880fdec2af2aec6a250cc369259.jpg",
+            "unlockTime": 1782816749
+          }
+        ]
+      }
     },
     {
       "title": "ORDER 13",
@@ -382,7 +737,7 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "13.07.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "originalPrice": "",
       "discountPercent": 0,
       "screenshots": [
@@ -399,7 +754,54 @@
       "trailers": [
         "https://video.akamai.steamstatic.com/store_trailers/2259310/843278/69c2033be514b1c4e105cf1cc60335e684edf1a4/1750809979/hls_264_master.m3u8?t=1741611313",
         "https://video.akamai.steamstatic.com/store_trailers/2259310/813354/1cf51ec997d7360b07a4a75f1e3f72261d6a947c/1750809978/hls_264_master.m3u8?t=1737457753"
-      ]
+      ],
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 1.7,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 8,
+        "totalCount": 33,
+        "percent": 24,
+        "recentAchievements": [
+          {
+            "apiName": "ACH_ANTIGRAVIATOR",
+            "name": "Победите гравитацию!",
+            "desc": "Взаимодействуйте с постером Antigraviator",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2259310/3f5ef8d7710953cea6cd3d7b69bdff57ca49d216.jpg",
+            "unlockTime": 1783936782
+          },
+          {
+            "apiName": "ACH_SHIP_10_WH",
+            "name": "Специалист по доставке со склада",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2259310/ec6222709a212303cdbe3a47f823cf17febfbb62.jpg",
+            "unlockTime": 1783933552
+          },
+          {
+            "apiName": "ACH_SHIP_BODYPART",
+            "name": "Коробочка с сюрпризом",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2259310/756f578d02bbb9f5dc9f62454eb5b1436e312e31.jpg",
+            "unlockTime": 1783933552
+          },
+          {
+            "apiName": "ACH_COMPLETE_DAY_1",
+            "name": "Вот и день прошел",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2259310/585b1d6080c15a37de587e47f515f212aa5a67a9.jpg",
+            "unlockTime": 1783932738
+          },
+          {
+            "apiName": "ACH_CAT_LOL",
+            "name": "Мя-ха-ха!!!!",
+            "desc": "Взаимодействуйте с мемом про кота",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2259310/1bd4f98423157f8104eb33f7ae78582724d533aa.jpg",
+            "unlockTime": 1783932634
+          }
+        ]
+      }
     },
     {
       "title": "Red Dead Redemption 2",
@@ -412,7 +814,7 @@
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900_2x.jpg?t=1759502961",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/page_bg_raw.jpg?t=1759502961",
       "steamAppId": "1174180",
-      "price": "$14,99 / ~1 235 ₽ / 649 ₴ / 7 499 ₸",
+      "price": "$14,99 / ~1 245 ₽ / 649 ₴ / 7 499 ₸",
       "isFree": "false",
       "metacriticScore": "93",
       "metacriticUrl": "https://www.metacritic.com/game/pc/red-dead-redemption-2?ftag=MCD-06-10aaa1f",
@@ -426,8 +828,8 @@
       "cried": false,
       "burned": false,
       "isAuction": false,
-      "datePriceUpdated": "02.12.2026",
-      "originalPrice": "$59,99 / ~4 941 ₽ / 2 599 ₴ / 29 999 ₸",
+      "datePriceUpdated": "03.12.2026",
+      "originalPrice": "$59,99 / ~4 981 ₽ / 2 599 ₴ / 29 999 ₸",
       "discountPercent": 75,
       "screenshots": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
@@ -439,7 +841,54 @@
       "trailers": [
         "https://video.akamai.steamstatic.com/store_trailers/1174180/254764/7a9619def1d2b41fbb7aeab0ebd6a2b4ada81f0d/1750634248/hls_264_master.m3u8?t=1574881352",
         "https://video.akamai.steamstatic.com/store_trailers/1174180/254763/b5d4c79496d88d3e08c5968d7bd18b20db5efaa1/1750634245/hls_264_master.m3u8?t=1574881363"
-      ]
+      ],
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 56.5,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 14,
+        "totalCount": 51,
+        "percent": 27,
+        "recentAchievements": [
+          {
+            "apiName": "Achievement10",
+            "name": "Бесконечное лето",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/caca2e3bed70ec5ce18c7d7e9a261aef5cf55737.jpg",
+            "unlockTime": 1795085084
+          },
+          {
+            "apiName": "Achievement9",
+            "name": "Ковбой-строитель",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/d2fdc9461799c466b1ff7a9f3666cd2dbb4f61e3.jpg",
+            "unlockTime": 1794480138
+          },
+          {
+            "apiName": "Achievement8",
+            "name": "Искупление",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/94fa0722da3453c6cd222b97b77880c29f7dc97c.jpg",
+            "unlockTime": 1792501919
+          },
+          {
+            "apiName": "Achievement7",
+            "name": "В третий раз повезет",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/70286589047c58568477e6ba124161d6047cd023.jpg",
+            "unlockTime": 1792410445
+          },
+          {
+            "apiName": "Achievement21",
+            "name": "Из крайности в крайность",
+            "desc": "Достигнуть максимального или минимального уровня чести",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1174180/da06def2b4fd81d0e02beb4eee72f35666165b5f.jpg",
+            "unlockTime": 1791979437
+          }
+        ]
+      }
     },
     {
       "title": "Photomaly",
@@ -467,7 +916,7 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "20.08.2026",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "postUrl": "https://t.me/cherteyart/802",
       "originalPrice": "",
       "discountPercent": 0,
@@ -490,7 +939,54 @@
       "difficulty": "",
       "isTop": false,
       "topRank": 0,
-      "showReviewText": false
+      "showReviewText": false,
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 1.6,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 5,
+        "totalCount": 10,
+        "percent": 50,
+        "recentAchievements": [
+          {
+            "apiName": "ACH_GOOD_ENDING",
+            "name": "Family Matters",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4286120/0e000ce0dd6f77bcf7db9e4f8d48bf7b4734a90e.jpg",
+            "unlockTime": 1787219646
+          },
+          {
+            "apiName": "ACH_FIRST_FILM_DEVELOPED",
+            "name": "Chemical Romance",
+            "desc": "Successfully develop your first film roll.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4286120/fd40ad6324d56dd63980d86ab6926ab89ea44772.jpg",
+            "unlockTime": 1787215365
+          },
+          {
+            "apiName": "ACH_CUSTOMER_WALLPAPER",
+            "name": "Totally Normal Behavior",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4286120/0f13ff12e486c96f838c0627376b41d9289587a8.jpg",
+            "unlockTime": 1787214641
+          },
+          {
+            "apiName": "ACH_DID_I_SEE_SOMEONE",
+            "name": "Did I See Someone?",
+            "desc": "",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4286120/57aa4736dc0e7125fe3e3df650e00c978dc84622.jpg",
+            "unlockTime": 1787214374
+          },
+          {
+            "apiName": "ACH_FIRST_PERFECT_SALE",
+            "name": "Picture Perfect",
+            "desc": "Complete your first customer order.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4286120/d4df5b7bc157b8bbf73f2b50ee59994a74ce913f.jpg",
+            "unlockTime": 1787214243
+          }
+        ]
+      }
     },
     {
       "title": "Little Nightmares",
@@ -519,7 +1015,7 @@
       "burned": false,
       "isAuction": false,
       "dateWatched": "31.10.2025",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "isTop": true,
       "topRank": 0,
       "originalPrice": "$19,99 / 1 429 ₽ / 649 ₴ / 5 999 ₸",
@@ -546,7 +1042,7 @@
       "website": "https://say.games/games/shipping-store-simulator-2037/",
       "dlcCount": "0",
       "altPoster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9wxJywIK3leazXAKeXOQ8cLKN0wKukWR9YbQfcbdAg217U46Aut8RKpE&s=10",
-      "datePriceUpdated": "02.12.2026",
+      "datePriceUpdated": "03.12.2026",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/11f87f17-1439-4079-af5d-d3d778a76800-profile_image-600x600.jpeg",
       "ourRating": "Без оценки",
       "difficulty": "",
