@@ -390,7 +390,7 @@ function applySteamFieldsSafe(target, fresh) {
 }
 
 // ============================================================================
-// STEAM: ВЛАДЕНИЕ ИГРАМИ, ПРОГРЕСС И АЧИВКИ
+// STEAM: ВЛАДЕНИЕ ИГРАМИ, СЕМЕЙНАЯ БИБЛИОТЕКА, ПРОГРЕСС И АЧИВКИ
 // ============================================================================
 async function fetchOwnedGamesMap(steam64Id) {
   if (!STEAM_API_KEY || !steam64Id) return null;
@@ -399,9 +399,7 @@ async function fetchOwnedGamesMap(steam64Id) {
   const games = json?.response?.games;
   if (!Array.isArray(games)) return null;
   const map = new Map();
-  for (const g of games) {
-    map.set(String(g.appid), g);
-  }
+  for (const g of games) map.set(String(g.appid), g);
   return map;
 }
 
@@ -499,7 +497,6 @@ async function runPricesUpdate(settings, todayStr, nowStr) {
     g.isFree = p.isFree;
     g.datePriceUpdated = todayStr;
 
-    // Заодно чиним битый постер, если стоит старый без хэша или заглушка
     if (!g.poster || g.poster.includes('via.placeholder.com') || g.poster.includes('cdn.cloudflare.steamstatic.com')) {
       const { poster, backdrop } = await resolvePosterAndBackdrop(id, primaryBrowse.get(id), null);
       if (poster) g.poster = poster;
@@ -579,12 +576,11 @@ async function runWishlistSync(settings, todayStr, nowStr, forceFull = false) {
   }
 
   console.log(`[wishlist] Синхронизация Вишлиста Steam (${forceFull ? 'полная' : 'инкрементальная'})...`);
-  const wlApiUrl = `https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=${steam64Id}` + (STEAM_API_KEY ? `&key=${encodeURIComponent(STEAM_API_KEY)}` : '');
-  const wlResp = await fetchJson(wlApiUrl);
+  const wlResp = await fetchJson(`https://api.steampowered.com/IWishlistService/GetWishlist/v1/?steamid=${steam64Id}`);
   const steamItems = wlResp?.response?.items;
 
   if (!Array.isArray(steamItems)) {
-    console.log('[wishlist] Не удалось получить список желаемого Steam (проверь открытость профиля). Файл не изменён.');
+    console.log('[wishlist] Вишлист Steam пуст (0 игр) или скрыт настройками приватности — Wishlist.json не изменён.');
     return;
   }
 
@@ -592,14 +588,13 @@ async function runWishlistSync(settings, todayStr, nowStr, forceFull = false) {
   const steamWlMap = new Map();
   for (const it of steamItems) {
     const id = String(it.appid);
-    if (ownedMap && ownedMap.has(id)) continue; // Купленные игры гарантированно убираем из вишлиста
+    if (ownedMap && ownedMap.has(id)) continue; // Купленные игры убираем из вишлиста
     steamWlMap.set(id, it);
   }
 
   const wlRoot = await readJsonSafe(WISHLIST_PATH, { _metadata_: {}, games: [] });
   const existingArr = Array.isArray(wlRoot.games) ? wlRoot.games : [];
 
-  // 1. Оставляем только те, что всё ещё в желаемом и не куплены
   const kept = [];
   const existingById = new Map();
   let removedCount = 0;
@@ -614,13 +609,11 @@ async function runWishlistSync(settings, todayStr, nowStr, forceFull = false) {
     }
   }
 
-  // 2. Пакетно запрашиваем цены и ассеты для всех актуальных игр вишлиста
   const activeIds = [...steamWlMap.keys()];
   const { priceMap, primaryBrowse } = activeIds.length
     ? await fetchSmartPricesBatch(activeIds)
     : { priceMap: new Map(), primaryBrowse: new Map() };
 
-  // 3. Добавляем новые и при forceFull обновляем старые
   let addedCount = 0;
   let refreshedCount = 0;
 
@@ -681,24 +674,24 @@ async function runWishlistSync(settings, todayStr, nowStr, forceFull = false) {
   };
   wlRoot.games = kept;
   await writeJson(WISHLIST_PATH, wlRoot);
-  console.log(`[wishlist] Итог: всего=${kept.length}, добавлено=${addedCount}, удалено(купл/убр)=${removedCount}, обновлено=${refreshedCount}`);
+  console.log(`[wishlist] Итог: всего=${kept.length}, добавлено=${addedCount}, удалено=${removedCount}, обновлено=${refreshedCount}`);
 }
 
 async function runLibraryAndProgressSync(settings, nowStr, includeLibrary = true) {
   const steam64Id = String(settings.steam64Id || '').trim();
   if (!STEAM_API_KEY || !/^\d{17}$/.test(steam64Id)) {
-    console.log('[library/progress] Пропуск: нужен STEAM_WEB_API_KEY (Secret) и steam64Id в site-settings.json.');
+    console.log('[library/progress] Пропуск: нет STEAM_WEB_API_KEY (Secret) или steam64Id — блок скрыт.');
     return;
   }
 
   console.log('[library/progress] Получаем список купленных игр Steam...');
   const ownedMap = await fetchOwnedGamesMap(steam64Id);
   if (!ownedMap) {
-    console.log('[library/progress] Steam не вернул библиотеку (проверь приватность профиля и STEAM_WEB_API_KEY).');
+    console.log('[library/progress] Steam не вернул библиотеку (проверь приватность профиля и ключ).');
     return;
   }
 
-  // А) Обновляем прогресс (часы + ачивки) для заказных игр в RequestedGames.json
+  // А) Прогресс (часы + ачивки) для заказных игр в RequestedGames.json
   const gamesRoot = await readJsonSafe(GAMES_PATH, { _metadata_: {} });
   const reqGames = getAllRequestedGames(gamesRoot);
   let reqProgUpdated = 0;
@@ -726,20 +719,48 @@ async function runLibraryAndProgressSync(settings, nowStr, includeLibrary = true
 
   if (!includeLibrary) return;
 
-  // Б) Обновляем отдельную базу SteamLibrary.json (только лично купленные игры)
+  // Б) Отдельная база SteamLibrary.json (личные + опционально семейные аккаунты)
   const libRoot = await readJsonSafe(LIBRARY_PATH, { _metadata_: {}, games: [] });
   const existingMap = new Map((libRoot.games || []).map((g) => [String(g.steamAppId), g]));
 
-  const newIds = [...ownedMap.keys()].filter((id) => !existingMap.has(id));
+  const combinedMap = new Map();
+  for (const [id, owned] of ownedMap.entries()) {
+    combinedMap.set(id, { owned, isFamily: false, familyOwner: '' });
+  }
+
+  const familyAccounts = Array.isArray(settings.familyAccounts) ? settings.familyAccounts : [];
+  let familyCount = 0;
+
+  for (const acc of familyAccounts) {
+    const fId = String(acc?.steam64Id || acc || '').trim();
+    const fName = String(acc?.name || '').trim();
+    if (!/^\d{17}$/.test(fId) || fId === steam64Id) continue;
+
+    const famOwned = await fetchOwnedGamesMap(fId);
+    if (!famOwned) {
+      console.log(`[library] Семейный аккаунт ${fName || fId}: профиль закрыт или недоступен, пропуск.`);
+      continue;
+    }
+    for (const [id, owned] of famOwned.entries()) {
+      if (combinedMap.has(id)) continue;
+      combinedMap.set(id, { owned, isFamily: true, familyOwner: fName });
+      familyCount++;
+    }
+    await sleep(300);
+  }
+
+  const newIds = [...combinedMap.keys()].filter((id) => !existingMap.has(id));
   const browseNew = newIds.length
     ? await fetchStoreBrowseBatch(newIds, settings.steamRegion || 'UA', { include_basic_info: true })
     : new Map();
 
   const updatedLib = [];
-  let achFetchBudget = 25; // Не более 25 новых запросов ачивок за один прогон (бережно к API)
+  let achFetchBudget = 25;
 
-  for (const [id, owned] of ownedMap.entries()) {
+  for (const [id, meta] of combinedMap.entries()) {
+    const { owned, isFamily, familyOwner } = meta;
     let entry = existingMap.get(id);
+
     if (!entry) {
       const storeItem = browseNew.get(id);
       const { poster, backdrop } = await resolvePosterAndBackdrop(id, storeItem, null);
@@ -753,45 +774,62 @@ async function runLibraryAndProgressSync(settings, nowStr, includeLibrary = true
         poster: poster || `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${id}/header.jpg`,
         backdrop: backdrop || '',
         overview: decodeHtml(storeItem?.basic_info?.short_description || ''),
+        isFamily,
+        familyOwner,
         steamProgress: null
       };
+    } else {
+      entry.isFamily = isFamily;
+      entry.familyOwner = familyOwner;
     }
 
-    const prevTs = Number(entry.steamProgress?.lastPlayedTs || -1);
-    const curTs = Number(owned.rtime_last_played || 0);
-    const curHours = Math.round(((owned.playtime_forever || 0) / 60) * 10) / 10;
+    if (!isFamily) {
+      const prevTs = Number(entry.steamProgress?.lastPlayedTs || -1);
+      const curTs = Number(owned.rtime_last_played || 0);
+      const curHours = Math.round(((owned.playtime_forever || 0) / 60) * 10) / 10;
 
-    if ((!entry.steamProgress || prevTs !== curTs || entry.steamProgress.playtimeHours !== curHours) && owned.playtime_forever > 0 && achFetchBudget > 0) {
-      entry.steamProgress = await fetchGameAchievementsProgress(steam64Id, id, owned, settings.ianaTimeZone);
-      achFetchBudget--;
-      await sleep(250);
-    } else if (!entry.steamProgress) {
-      entry.steamProgress = {
-        owned: true,
-        playtimeHours: curHours,
-        playtime2WeeksHours: Math.round(((owned.playtime_2weeks || 0) / 60) * 10) / 10,
-        lastPlayed: curTs > 0 ? formatDateTime(settings.ianaTimeZone, new Date(curTs * 1000), false) : '',
-        lastPlayedTs: curTs,
-        unlockedCount: 0,
-        totalCount: 0,
-        percent: 0,
-        recentAchievements: []
-      };
+      if ((!entry.steamProgress || prevTs !== curTs || entry.steamProgress.playtimeHours !== curHours) && owned.playtime_forever > 0 && achFetchBudget > 0) {
+        entry.steamProgress = await fetchGameAchievementsProgress(steam64Id, id, owned, settings.ianaTimeZone);
+        achFetchBudget--;
+        await sleep(250);
+      } else if (!entry.steamProgress) {
+        entry.steamProgress = {
+          owned: true,
+          playtimeHours: curHours,
+          playtime2WeeksHours: Math.round(((owned.playtime_2weeks || 0) / 60) * 10) / 10,
+          lastPlayed: curTs > 0 ? formatDateTime(settings.ianaTimeZone, new Date(curTs * 1000), false) : '',
+          lastPlayedTs: curTs,
+          unlockedCount: 0,
+          totalCount: 0,
+          percent: 0,
+          recentAchievements: []
+        };
+      }
+    } else {
+      delete entry.steamProgress;
     }
 
     updatedLib.push(entry);
   }
 
-  updatedLib.sort((a, b) => (b.steamProgress?.lastPlayedTs || 0) - (a.steamProgress?.lastPlayedTs || 0) || (b.steamProgress?.playtimeHours || 0) - (a.steamProgress?.playtimeHours || 0));
+  updatedLib.sort((a, b) =>
+    Number(Boolean(a.isFamily)) - Number(Boolean(b.isFamily))
+    || (b.steamProgress?.lastPlayedTs || 0) - (a.steamProgress?.lastPlayedTs || 0)
+    || (b.steamProgress?.playtimeHours || 0) - (a.steamProgress?.playtimeHours || 0)
+    || (a.title || '').localeCompare(b.title || '', 'ru')
+  );
 
   libRoot._metadata_ = {
     streamer: settings.streamerName || '',
     totalGames: updatedLib.length,
+    ownGames: ownedMap.size,
+    familyGames: familyCount,
+    hasFamilyGames: familyCount > 0,
     lastUpdated: nowStr
   };
   libRoot.games = updatedLib;
   await writeJson(LIBRARY_PATH, libRoot);
-  console.log(`[library] Библиотека Steam обновлена: всего игр=${updatedLib.length}, новых=${newIds.length}`);
+  console.log(`[library] Библиотека Steam обновлена: всего=${updatedLib.length} (своих=${ownedMap.size}, семейных=${familyCount}), новых=${newIds.length}`);
 }
 
 // ============================================================================
@@ -947,7 +985,6 @@ async function runMoviesFullUpdate(settings, nowStr) {
     }
 
     if (fresh) {
-      // Обновляются ТОЛЬКО поля TMDB; altPoster, kinopoiskId, status, ourRating, bannedTimings и все метки не трогаем
       for (const [key, val] of Object.entries(fresh)) {
         if ((key === 'poster' || key === 'backdrop' || key === 'title' || key === 'overview') && !val) continue;
         m[key] = val;
