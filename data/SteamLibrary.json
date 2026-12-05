@@ -5,7 +5,7 @@
     "ownGames": 227,
     "familyGames": 0,
     "hasFamilyGames": false,
-    "lastUpdated": "03.12.2026 23:31"
+    "lastUpdated": "05.12.2026 04:56"
   },
   "games": [
     {
@@ -1008,6 +1008,63 @@
       }
     },
     {
+      "steamAppId": "220240",
+      "title": "Far Cry 3",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/library_600x900_2x.jpg?t=1785282057",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/c725e382eb20773deeba54cd172e163b0fa41387/library_hero_2x.jpg?t=1785282057",
+      "overview": "Примерьте на себя роль Джейсона Броди, застрявшего на островах Рук. Исследуйте тропический открытый мир, где царит беззаконие. Используйте мощный арсенал оружия для спасения друзей и побега из этой обители безумия в знаменитом напряженном шутере от первого лица.",
+      "isFamily": false,
+      "familyOwner": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 8.9,
+        "playtime2WeeksHours": 8.9,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 14,
+        "totalCount": 44,
+        "percent": 32,
+        "recentAchievements": [
+          {
+            "apiName": "FarCry3_Ach_7",
+            "name": "Я тебе говорил?",
+            "desc": "Узнайте, что такое безумие.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/fb77b9a7e1c20c16e9d907b364304af1baff6f7e.jpg",
+            "unlockTime": 1796385679
+          },
+          {
+            "apiName": "FarCry3_Ach_6",
+            "name": "Возврат Уолл-стрит",
+            "desc": "Спасите друга от пыток.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/5cfac618f452a18fd57cec811bd362ea35547ada.jpg",
+            "unlockTime": 1796382267
+          },
+          {
+            "apiName": "FarCry3_Ach_43",
+            "name": "Островной папарацци",
+            "desc": "Пометьте 25 врагов с помощью камеры (только для одиночной игры).",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/ebb922c166371beb8e193730af55636c454a8f37.jpg",
+            "unlockTime": 1796377941
+          },
+          {
+            "apiName": "FarCry3_Ach_5",
+            "name": "Руки прочь",
+            "desc": "Не дайте продать друга в рабство.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/f16ea2079f61a4ed8fdb649ecffcaaecadafcf82.jpg",
+            "unlockTime": 1796122844
+          },
+          {
+            "apiName": "FarCry3_Ach_21",
+            "name": "Все палки",
+            "desc": "Включите 9 радиовышек.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/b792915c0a739a0585917fc6c0ade610a60eb595.jpg",
+            "unlockTime": 1796120778
+          }
+        ]
+      }
+    },
+    {
       "steamAppId": "105600",
       "title": "Terraria",
       "year": "",
@@ -1302,63 +1359,6 @@
         "totalCount": 0,
         "percent": 0,
         "recentAchievements": []
-      }
-    },
-    {
-      "steamAppId": "220240",
-      "title": "Far Cry 3",
-      "year": "",
-      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/library_600x900_2x.jpg?t=1785282057",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/c725e382eb20773deeba54cd172e163b0fa41387/library_hero_2x.jpg?t=1785282057",
-      "overview": "Примерьте на себя роль Джейсона Броди, застрявшего на островах Рук. Исследуйте тропический открытый мир, где царит беззаконие. Используйте мощный арсенал оружия для спасения друзей и побега из этой обители безумия в знаменитом напряженном шутере от первого лица.",
-      "isFamily": false,
-      "familyOwner": "",
-      "steamProgress": {
-        "owned": true,
-        "playtimeHours": 6.5,
-        "playtime2WeeksHours": 6.5,
-        "lastPlayed": "",
-        "lastPlayedTs": 0,
-        "unlockedCount": 11,
-        "totalCount": 44,
-        "percent": 25,
-        "recentAchievements": [
-          {
-            "apiName": "FarCry3_Ach_5",
-            "name": "Руки прочь",
-            "desc": "Не дайте продать друга в рабство.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/f16ea2079f61a4ed8fdb649ecffcaaecadafcf82.jpg",
-            "unlockTime": 1796122844
-          },
-          {
-            "apiName": "FarCry3_Ach_21",
-            "name": "Все палки",
-            "desc": "Включите 9 радиовышек.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/b792915c0a739a0585917fc6c0ade610a60eb595.jpg",
-            "unlockTime": 1796120778
-          },
-          {
-            "apiName": "FarCry3_Ach_4",
-            "name": "Один из нас",
-            "desc": "Завершите вступление в племя ракьят.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/99c359c13454546e25911f5ad74f1640e3200ae9.jpg",
-            "unlockTime": 1796037282
-          },
-          {
-            "apiName": "FarCry3_Ach_25",
-            "name": "Дневник джунглей",
-            "desc": "Раскройте 50 записей в путеводителе.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/37db14438251f76001396dd58ebca3863814422c.jpg",
-            "unlockTime": 1796034177
-          },
-          {
-            "apiName": "FarCry3_Ach_3",
-            "name": "Худшее свидание",
-            "desc": "Спаситесь из горящего отеля.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/2469a54c7518c8f1313014ad62c909dc4edcf2df.jpg",
-            "unlockTime": 1796033785
-          }
-        ]
       }
     },
     {
