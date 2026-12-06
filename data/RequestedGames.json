@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "06.12.2026 12:02",
+    "lastUpdated": "06.12.2026 16:46",
     "isOnlineBtnVisible": true,
     "showRandomBtn": false,
     "randomExcludeStreamer": false,
@@ -19,7 +19,6 @@
       "genres": "Приключенческие игры",
       "studios": "Tarsier Studios (Изд: BANDAI NAMCO Entertainment)",
       "overview": "Little Nightmares II — приключенческая игра с нагнетанием саспенса. Вы играете за мальчика Моно, попавшего в мир, деформированный злой Передачей. С новой подругой Шестой он пытается найти ее источник.",
-      "detailedDesc": "PC Enhanced EditionПогрузитесь в тревожное приключение, которое вы никогда не забудете, теперь в завораживающем формате 4K без ограничения FPS. Владельцы Little Nightmares II также получают бесплатный доступ к обновлениям улучшенного издания Little Nightmares II. Визуальные улучшения в рамках улучшенного издания включают отражения с трассировкой лучей, улучшенные объемные тени и повышенную детализацию игры, например интерактивные частицы. Новый иммерсивный 3D-микс звуковых ландшафтов также будет доступен в форматах 5.1 и 7.1, обеспечивая в игре Little Nightmares II еще больший эффект присутствия.Для оптимальной улучшенной игрыОПЕРАЦИОННАЯ СИСТЕМА: Windows 10ПРОЦЕССОР: Intel Core i5-8400 | AMD Ryzen 5 1600ПАМЯТЬ: 8 ГБ ОЗУВИДЕОКАРТА: Nvidia GeForce RTX 2080, 8 ГБ | AMD RX 6800Издание Digital Deluxe EditionКупите делюкс-издание и получите следующий цифровой контент:– Полная версия игры Little Nightmares II– Загружаемое дополнение Nome’s AtticСледуйте за номами, чтобы найти эту особую игровую головоломку и открыть шляпу номов в качестве награды за прохождение.– Полный цифровой саундтрекСлушайте полный саундтрек Little Nightmares II, сочиненный Тобиасом Лиля (Tobias Lilja) из Tarsier Studios.– Цифровая книга иллюстраций «The Art of Little Nightmares II»Погрузитесь в историю создания Little Nightmares II с этим 56-страничным альбомом, полным эскизов, художественных работ и дизайнов художественной команды Tarsier Studios.– Набор обоев- Mono &amp; Six avatarsОб игреВернитесь в мир очаровательных ужасов Little Nightmares II — приключенческой игры с нагнетанием саспенса. Вы играете за мальчика Моно, попавшего в мир, деформированный Передачей от далекой башни.Вместе с Шестой, девочкой в желтом плаще, ставшей его проводником, Моно пытается раскрыть темные тайны Маяка. В нелегком путешествии Моно и Шестая столкнутся со множеством новых угроз со стороны ужасных жителей этого мира.Осмелитесь ли вы противостоять этим новым маленьким кошмарам?",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/library_600x900_2x.jpg?t=1730127763",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/page_bg_raw.jpg?t=1730127763",
       "steamAppId": "860510",
@@ -28,9 +27,9 @@
       "metacriticScore": "83",
       "metacriticUrl": "https://www.metacritic.com/game/pc/little-nightmares-ii?ftag=MCD-06-10aaa1f",
       "website": "https://little-nightmares.com",
-      "dlcCount": "0",
+      "dlcCount": "1",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 2,
+      "id": 860510,
       "dateRequested": "11.10.2025",
       "status": "Пройдено",
       "ourRating": "8",
@@ -42,7 +41,25 @@
       "isTop": true,
       "topRank": 2,
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_b7bdc32338c0261ee0773ad0b13024c853a2141c.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_a17e682e91c93695f2855be46428c4fc04c997f3.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_a2f4c8ad95844656764d6b7d3a033fc787e82144.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_fa043ec9f1f044e57085bbff9b5200d60fa05d91.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_6da5e5f073542d9e47d0d0bd0fe813010f8fb9a7.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_cf35b2752cf954a0a073552f665b88e4e043d55d.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_17c4607b164583f20db7bf1f11ebb50e90188c7c.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_ea7cea4bc1e7121a342aef71d2d413faa4dd2707.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_c31ac7317c0d81cbffb813fb3cf3c8e349d9d235.1920x1080.jpg?t=1730127763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/860510/ss_0edccb29aa20a69cb5ac55ca1a6c6e8a5eb6428d.1920x1080.jpg?t=1730127763"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/860510/348853/cd181e6e4c4569c60eb63f3795c75ab09578aeb8/1750590468/hls_264_master.m3u8?t=1614084144",
+        "https://video.akamai.steamstatic.com/store_trailers/860510/343861/25541a00968b788adb2e427174a31ca3b3cb9a5c/1750590434/hls_264_master.m3u8?t=1611837396",
+        "https://video.akamai.steamstatic.com/store_trailers/860510/339803/f290b764e5091804a7ac219055af9a92ba0540ab/1750590410/hls_264_master.m3u8?t=1610537173",
+        "https://video.akamai.steamstatic.com/store_trailers/860510/324738/32e0a3d2a3e57bde1666e265ea03da9111167553/1750590387/hls_264_master.m3u8?t=1604937682"
+      ]
     },
     {
       "title": "Little Nightmares III",
@@ -52,18 +69,17 @@
       "genres": "Приключенческие игры",
       "studios": "Supermassive Games (Изд: Bandai Namco Entertainment)",
       "overview": "В Little Nightmares III вам предстоит помочь Low и Alone выйти из Ниоткуда. Объедините усилия, чтобы выжить в опасном мире, полном иллюзий и теней. Взгляните в лицо своим детским страхам вместе с другом в совместной онлайн-игре или в одиночку со спутником с ИИ.",
-      "detailedDesc": "Deluxe EditionПродлите своё путешествие по Спирали с делюкс-изданием Little Nightmares III! Получите Полный набор дополнений «Тайны Спирали» с двумя новыми главами и два набора костюмов — Паромщика и обитателей.Об игреДва ребёнка заблудились в пугающем мире, где нет места детям. Если друзья не найдут выхода из Ниоткуда, их ждёт участь страшнее смерти.Играйте за Малого и Одну, лучших друзей, которые до знакомства скитались по пустынным землям порознь. У каждого из них есть любимое оружие: Малой носит лук, а Одна — гаечный ключ. Вместе они пытаются выжить, пробираясь по тайным лазам, преодолевая препятствия и защищая друг друга. Чтобы прокладывать себе путь и находить то, что скрыто, вам придётся полагаться не только на себя, но и на союзника, будь то ваш друг или персонаж, управляемый компьютером. Вам встретится множество подсказок и лазеек, которыми могут воспользоваться изобретательные дети. Стреляя из лука, Малой способен сбивать высоко расположенные цели, перерезать верёвки и поражать летающих противников, а гаечный ключ помогает Одной добивать оглушённых неприятелей, рушить преграды и управлять огромными механизмами.Ниоткуда — опасное место, где на каждом шагу вам будут встречаться чудовища. Они не оставят без внимания маленьких гостей, которые осмелятся вторгнуться в их жилища. Вам предстоит прятаться от Ужасной детки в занесённых песком руинах Некрополя, спасаться от кровожадных конфетных бесят на жуткой кондитерской фабрике и уворачиваться из-под ног у гигантов в отвратительном парке аттракционов. Чтобы выжить, будьте готовы в любой момент перейти на бег, спрятаться и даже вступить в бой.Красота безжизненных пейзажей Ниоткуда обманчива. Немало страшных тайн ждёт Малого и Одну на пути по Спирали. Куда бы они ни пришли, их будут ждать новые опасности и всё более жуткие картины, которые вызовут в памяти болезненные воспоминания о прошлом. Смогут ли Малой и Одна спастись от этого бесконечного кошмара? Зависит только от вас…",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/library_600x900_2x.jpg?t=1790849221",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/page_bg_raw.jpg?t=1783431943",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/page_bg_raw.jpg?t=1790849221",
       "steamAppId": "1392860",
       "price": "$25,99 / 2 849 ₽ / 1 199 ₴ / 19 799 ₸",
       "isFree": "false",
       "metacriticScore": "Нет оценок",
       "metacriticUrl": "",
       "website": "",
-      "dlcCount": "0",
+      "dlcCount": "8",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 3,
+      "id": 1392860,
       "dateRequested": "12.10.2025",
       "status": "Бросила",
       "ourRating": "3",
@@ -75,7 +91,24 @@
       "isTop": true,
       "topRank": 1,
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/d0802b426b1116c4d0f7c92cc81de359bc342345/ss_d0802b426b1116c4d0f7c92cc81de359bc342345.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/2895b195f79c30ae097dd4525301288b97ac0c95/ss_2895b195f79c30ae097dd4525301288b97ac0c95.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/bb507b20463211ae9c76e09b950f0a70f8213afa/ss_bb507b20463211ae9c76e09b950f0a70f8213afa.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/c4ff1a965b1a769314a9952f40e6bf445b2adfac/ss_c4ff1a965b1a769314a9952f40e6bf445b2adfac.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/c9123d3c3e1c639937caa12185a1d3fc4b43d413/ss_c9123d3c3e1c639937caa12185a1d3fc4b43d413.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/3317c0038f9ebdc75beb8ce4b92368285cc17f94/ss_3317c0038f9ebdc75beb8ce4b92368285cc17f94.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/f1cf2440771caf401fd5af3010a3dd30100494c5/ss_f1cf2440771caf401fd5af3010a3dd30100494c5.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/a385f2bcf0b138bcd65e1c1bb70d126478eec6b3/ss_a385f2bcf0b138bcd65e1c1bb70d126478eec6b3.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/951d2a14c6ac62284111d3708816df8766d39b17/ss_951d2a14c6ac62284111d3708816df8766d39b17.1920x1080.jpg?t=1790849221",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/0266e383a8bca23411d6a7676aa9ba27cc27d487/ss_0266e383a8bca23411d6a7676aa9ba27cc27d487.1920x1080.jpg?t=1790849221"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/1392860/592926678/38e0e1e9ee2c71846353289c060c2c730b9f232e/1760085266/hls_264_master.m3u8?t=1760089246",
+        "https://video.akamai.steamstatic.com/store_trailers/1392860/239822550/da625d3751349b434e277b053564522a64526328/1750846897/hls_264_master.m3u8?t=1750858715",
+        "https://video.akamai.steamstatic.com/store_trailers/1392860/611414/ad933477bfe1b1f0fb80a23bd997ecc682bc0bfe/1751231833/hls_264_master.m3u8?t=1695718223"
+      ]
     },
     {
       "title": "THE LONGING",
@@ -85,18 +118,17 @@
       "genres": "Приключенческие игры, Инди, Ролевые игры",
       "studios": "Studio Seufz (Изд: Application Systems Heidelberg)",
       "overview": "Необычная смесь приключения и неторопливого хождения. Ваша задача — ждать пробуждения короля в полном одиночестве глубоко под землей... в течение 400 дней.",
-      "detailedDesc": "Актуальное&quot;The Longing – игра (кстати, номинированная на IGF Awards 2020 в категории «новичок»), которая не стремится развлечь, но предлагает очень интересную идею, заставляет немного задуматься и даже недолго погрустить. Чтобы проникнуться ею, нужно принять ее концепцию и настроиться на ее волну. И уметь ждать – король проснется еще не скоро.&quot;8/10 - cubiq.ru &quot;Players can expect one of the most unusual video games of the year with The Longing from Studio Seufz&quot; - heise.de, Germany &quot;A very original and atmospheric gaming experience and a fascinating experiment.&quot;82/100 - PC Gamer, Sweden &quot;[...] we wish to accompany the Shade throughout his life, and he will accompany us even in our absences.&quot;90/100 - , Spain &quot;The Longing shows beautiful art and unhurried gameplay.&quot;4.2/5 - , Brazil &quot;The only flaw I can find in this little pearl is that we will hardly replay it, but it was created as a unique experience and so it will be for all those who buy it. You will not regret.&quot;95/100 - pcguru.hu &quot;The Longing is a fascinating adventure as long as you remember that it is not intended to be played in one, or even ten, sessions. &quot;80/100 - , Finland Об игреНеобычная смесь приключения и неторопливого хождения.Играйте за одинокого Теня, последнего слугу короля, некогда правившего подземным миром. Силы его иссякли, и он впал в глубокий 400-дневный сон, чтобы восстановить свою мощь. Ваш долг — ожидать его пробуждения в земляном дворце.Игра начинает отсчитывать 400 дней с момента запуска и не перестает, даже когда вы ничего в ней не делаете или выключаете ее.Так что лишь вам решать, как влачить это одинокое существование под землей. И не надо переживать, времени у вас предостаточно.Выберите свой стиль игрыНачните игру и просто включите ее снова через 400 дней, чтобы посмотреть финал. Вам вообще не нужно в нее играть. Но без вас Теню будет совсем одиноко.  Исследуйте пещеру и собирайте предметы для вашего уютного подземного жилища. Просто отправьте Теня на прогулку — ходит он небыстро, но и нам спешить некуда.  Прочитайте огромное количество классической литературы, от Ницше до &quot;Моби Дика&quot; прямо в игре, ну или пусть хотя бы Тень их почитает. Ведь время идет быстрее, если занят делом. (В данный момент все книги доступны ТОЛЬКО на английском языке.)  Ослушайтесь приказов короля и исследуйте дальние части пещеры. Это путешествие во тьме обещает быть опасным и долгим...  ОсобенностиМедленное исследование просторной нарисованной от руки пещеры.Атфосферный подземный синт-саундтрек.Различные концовки.Множество тщательно спрятанных секретов.Загадки на время.Одинокий, но милый главный герой.ВНИМАНИЕ: игра начинает отсчитывать время с момента запуска и не перестает, даже когда вы выключаете ее или ваш компьютер.",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/library_600x900_2x.jpg?t=1794395159",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/page_bg_raw.jpg?t=1776285798",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/page_bg_raw.jpg?t=1794395159",
       "steamAppId": "893850",
       "price": "$7,68 / 486 ₽ / 286 ₴ / 3 640 ₸",
       "isFree": "false",
       "metacriticScore": "79",
       "metacriticUrl": "https://www.metacritic.com/game/pc/the-longing?ftag=MCD-06-10aaa1f",
       "website": "http://www.399d-23h-59m-59s.com/",
-      "dlcCount": "0",
+      "dlcCount": "1",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 4,
+      "id": 893850,
       "dateRequested": "13.10.2025",
       "status": "Бросила",
       "ourRating": "0",
@@ -132,7 +164,23 @@
             "unlockTime": 1781085155
           }
         ]
-      }
+      },
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_a24f2bdc5be9cb219a4446af73bd821847ddddef.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_d5df171148df92dab33afb3116e5477902cdc2cd.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_bc34519775003c07f3a3b8b2da7801f8fed1d533.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_56092a7400c7e4af039523bc755e2c24c20fb2b7.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_3503230db559b10fc70371358ca01c2325a17840.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_c6644c6c0ff03d7d970ba154a23718d5e9c1ebe9.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_d730a60059a55db2f7b22943b77ccf71a8f47c7b.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_4aef40b712ee19e3632973a6276ddff8bbc68d07.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_5088ba13a03a052374cb9fa9df205631bb12ddb4.1920x1080.jpg?t=1794395159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893850/ss_19aa95265e8d51a5f475bc66d0e3420dda2ff487.1920x1080.jpg?t=1794395159"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/893850/270465/af59a72a8ab90ca613fc10eef2be796017b4160a/1751159578/hls_264_master.m3u8?t=1693313719",
+        "https://video.akamai.steamstatic.com/store_trailers/893850/261518/d7dca93ea903a433c6cf5ea450ef74f8b915b117/1751159577/hls_264_master.m3u8?t=1693313723"
+      ]
     },
     {
       "title": "The Midnight Walk",
@@ -142,7 +190,6 @@
       "genres": "Приключенческие игры, Инди",
       "studios": "MoonHood (Изд: Fast Travel Games)",
       "overview": "Встречайте The Midnight Walk, новое инди-приключение от авторов Lost in Random. Подружитесь с одиноким фонарем и осветите себе путь по чудесному и ужасному миру. Обхитрите монстров и изучите жуткие детали ландшафта, созданного вручную из настоящей глины и анимированного покадрово.",
-      "detailedDesc": "Встречайте The Midnight Walk, новое инди-приключение от авторов Lost in Random.Подружитесь с одиноким фонарем и осветите себе путь по чудесному и ужасному миру. Обхитрите монстров и изучите жуткие детали ландшафта, созданного вручную из настоящей глины и анимированного покадрово.НЕЗАБЫВАЕМОЕ ПУТЕШЕСТВИЕ СВЕТА И ТЬМЫПутешествуйте с Potboy по извилистым тропам, вместе пытайтесь перехитрить пожирателей огня, отвлекая их пламенем, прячась и уклоняясь от самой тьмы. Ищите новых друзей и любуйтесь впечатляющими видами. Ваш путь будет полон как опасностей, так и радости.МРАЧНЫЙ И ПРЕКРАСНЫЙ МИР, СОЗДАННЫЙ ВРУЧНУЮ Все, что вы видите в The Midnight Walk, от слюнявого оскала монстров до верхушек деревьев, было сначала вылеплено из глины, а затем переведено в 3D с невероятным уровнем детализации. В результате получился уникальный многослойный фэнтезийный мир, созданный настоящими художниками покадровой съемки.",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/library_600x900_2x.jpg?t=1768295345",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/page_bg_raw.jpg?t=1768295345",
       "steamAppId": "2863640",
@@ -151,9 +198,9 @@
       "metacriticScore": "79",
       "metacriticUrl": "https://www.metacritic.com/game/pc/the-midnight-walk?ftag=MCD-06-10aaa1f",
       "website": "https://www.moonhood.se/",
-      "dlcCount": "0",
+      "dlcCount": "1",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 5,
+      "id": 2863640,
       "dateRequested": "14.10.2025",
       "status": "Пройдено",
       "ourRating": "8",
@@ -210,7 +257,18 @@
             "unlockTime": 1772111518
           }
         ]
-      }
+      },
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f777ffd192373ef00a5d863436b521380bbbee37.1920x1080.jpg?t=1768295345",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f7faf1d663763b3a37ec51f9a3a0e1ee7c55c2ab.1920x1080.jpg?t=1768295345",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f28547d5cbd6bc26411de9806099ad4833eea36b.1920x1080.jpg?t=1768295345",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_80e873fa9f710e63c87f819582238da281ca20b4.1920x1080.jpg?t=1768295345",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_3251a1166b7a6c4d50c955a6b3987d2cbcd9a66d.1920x1080.jpg?t=1768295345"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/2863640/884576/e68c8db8f3fe499da19b454026aa830e113852ab/1750820773/hls_264_master.m3u8?t=1746712447",
+        "https://video.akamai.steamstatic.com/store_trailers/2863640/848767894/a649dd3c26fecaad867d99ab4e62d229d1630ede/1750820774/hls_264_master.m3u8?t=1750084303"
+      ]
     },
     {
       "title": "REANIMAL",
@@ -220,18 +278,17 @@
       "genres": "Приключенческие игры",
       "studios": "Tarsier Studios (Изд: THQ Nordic, Amplifier Studios)",
       "overview": "Создатели Little Nightmares™ I и II приготовили для вас еще более мрачную и жуткую историю. В этом приключенческом хорроре брату и сестре придется пройти через ад, чтобы спасти пропавших друзей и выбраться с острова, бывшего их домом.",
-      "detailedDesc": "Издание Digital Deluxe EditionВ этой мистической хоррор-адвенчуре конец – лишь начало нового! Приобретите Digital Deluxe Edition игры REANIMAL, чтобы получить абонемент Season Pass на все три главы DLC, а также эксклюзивное DLC – маски: лисью и овечью головы.Об игреЧТО ТАКОЕ REANIMAL?Авторы игр Little Nightmares™ и Little Nightmares™ II приглашают вас отправиться в еще более кошмарное путешествие. В этом приключенческом хорроре для двоих вы будете играть за брата и сестру, вместе с которыми вам придется пройти через ад, чтобы спасти пропавших друзей. Используйте всю свою смекалку и ловкость, чтобы выжить на суше и на воде, помогайте друг другу, выберитесь с адского острова и отделайтесь от темных тайн, которые не отпускают вас.УЖАС И НАДЕЖДАВажная часть этой тревожной истории — тягучая и напряженная атмосфера, она постоянно довлеет над двумя сиротами, которые отчаянно держатся за надежду и стремятся к избавлению даже в самых ужасных обстоятельствах.В МРАЧНОМ И БЕЗУМНОМ МИРЕПробирайтесь по захватывающему, но такому пугающему миру, где основной путь — лишь часть разобщенных фрагментов истории. Во время полного опасностей путешествия открывайте все загадочные уголки этого мира, каждый из которых поведает вам что-то новое.ЖУТКОЕ ПРИКЛЮЧЕНИЕСохраняя свой уникальный стиль, Tarsier Studios создает мир безумных чудовищ и измученных, но несгибаемых детей. Фрагменты трудного прошлого брата и сестры вдохновили вид героев и чудовищ, которые теперь мучают их.БОЙТЕСЬ ВМЕСТЕНикто не должен проходить через ад в одиночку! В REANIMAL можно играть в одиночном или в совместном режиме локально или по сети, а общая камера с направленным обзором повышает давящую клаустрофобию и напряжение.",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/d4453d651e8e438e5d376a6455694bf79fa63419/library_capsule_2x.jpg?t=1795697623",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/f69618176f290ff25fc17798fc7d1407c582c839/page_bg_raw.jpg?t=1786129496",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/f69618176f290ff25fc17798fc7d1407c582c839/page_bg_raw.jpg?t=1795697623",
       "steamAppId": "2129530",
       "price": "$18,99 / 1 500 ₽ / 740 ₴ / 9 300 ₸",
       "isFree": "false",
       "metacriticScore": "80",
       "metacriticUrl": "https://www.metacritic.com/game/pc/reanimal?ftag=MCD-06-10aaa1f",
       "website": "https://reanimal.thqnordic.com",
-      "dlcCount": "0",
+      "dlcCount": "4",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 6,
+      "id": 2129530,
       "dateRequested": "15.10.2025",
       "status": "Пройдено",
       "ourRating": "10",
@@ -288,7 +345,26 @@
             "unlockTime": 1773421679
           }
         ]
-      }
+      },
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/19a638fbf5e2821fae387f88e492c44801f47885/ss_19a638fbf5e2821fae387f88e492c44801f47885.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/dccf798f7e98af871edc4b625700f2005854e9cb/ss_dccf798f7e98af871edc4b625700f2005854e9cb.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/82ca7105ed03969d014465312fb15050b029fc94/ss_82ca7105ed03969d014465312fb15050b029fc94.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/aab121e5bdaf552e60ed7e7503368fcc4e3bfaab/ss_aab121e5bdaf552e60ed7e7503368fcc4e3bfaab.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/f61e62d193307ea39c7f9efaeb751070bc2b1758/ss_f61e62d193307ea39c7f9efaeb751070bc2b1758.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/7c4e789ddae8dbaaa8705f98ac3e77a58baee2d0/ss_7c4e789ddae8dbaaa8705f98ac3e77a58baee2d0.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/29ada835c47d05899c13a40062cabc127fcef005/ss_29ada835c47d05899c13a40062cabc127fcef005.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/3763aea5b665fada46d2cc4904bd59da97c26f17/ss_3763aea5b665fada46d2cc4904bd59da97c26f17.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/0fb71e936ed9c74819ba5d69a7b07d0a3bb17596/ss_0fb71e936ed9c74819ba5d69a7b07d0a3bb17596.1920x1080.jpg?t=1795697623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/70363d3cba70dcfa66f3f9d597a41457fd12e8c1/ss_70363d3cba70dcfa66f3f9d597a41457fd12e8c1.1920x1080.jpg?t=1795697623"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/2129530/263149291/9e773f2c15cd32915819471deffe1196dfb63abd/1771917237/hls_264_master.m3u8?t=1771918401",
+        "https://video.akamai.steamstatic.com/store_trailers/2129530/102384489/3f2de1879715ec17d808b62bf0c409076787d781/1770202167/hls_264_master.m3u8?t=1770991072",
+        "https://video.akamai.steamstatic.com/store_trailers/2129530/1098099823/0a85b864bad4c1e0319f07a9dc97912102ab1368/1763651292/hls_264_master.m3u8?t=1763663890",
+        "https://video.akamai.steamstatic.com/store_trailers/2129530/1033882352/e3495094f2edc6e228d0455019df8be0c7e586a1/1754063337/hls_264_master.m3u8?t=1754075960",
+        "https://video.akamai.steamstatic.com/store_trailers/2129530/743492/dbe3229d3c6c3500a7bfe46e5fcbc0c94fead746/1751079788/hls_264_master.m3u8?t=1724215494"
+      ]
     },
     {
       "title": "Shady Part of Me",
@@ -298,7 +374,6 @@
       "genres": "Инди",
       "studios": "Douze Dixièmes (Изд: Focus Entertainment)",
       "overview": "Узнай печальную историю, полную неожиданных сюрпризов, и справься с душевными страданиями в путешествии по стране снов с превосходным художественным оформлением и чарующим голосом Ханны Мюррей («Игра престолов», «Молокососы»).",
-      "detailedDesc": "Shady Part of Me — волнительное путешествие по стране снов с превосходным художественным оформлением и чарующим голосом Ханны Мюррей («Игра престолов», «Молокососы»).Узнай печальную историю маленькой девочки и ее тени, оказавшихся в сюрреалистичном мире, полном неожиданных сюрпризов. Чтобы справиться с душевными страданиями и пройти лиричное приключение, героиня и ее спутница должны повзрослеть и научиться взаимодействовать.Играй с тенью и светом и переключайся между двухмерной и трехмерной графикой.Преодолей любые испытания благодаря уникальной способности перематывать события.Исследуй сюрреалистичный мир, будто написанный акварельными красками.Решай затягивающие головоломки, чтобы разорвать оковы сна.Познай себя в неповторимом приключении с глубоким смыслом.",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/library_600x900_2x.jpg?t=1727793514",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/page_bg_raw.jpg?t=1727793514",
       "steamAppId": "1116580",
@@ -309,7 +384,7 @@
       "website": "https://shady-part-of.me/",
       "dlcCount": "0",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 7,
+      "id": 1116580,
       "dateRequested": "16.10.2025",
       "status": "Пройдено",
       "ourRating": "8",
@@ -366,7 +441,23 @@
             "unlockTime": 1774003125
           }
         ]
-      }
+      },
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_f33bd6b65b2002916351fb042047b5956ad621b2.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_edb1b08cd31e127a7e3f37bc311ebd96bd051029.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_ffb1f578965871e217fef5aeaea855d7867933d6.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_e18bedd52d822b4cfbda77a5cf7a79b8f104295c.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_e47c8a9ab2dfdbf82a964040a4edb7a35c2b2c79.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_407968c5c491fc40a900fd8400c5b8ef0f1730c1.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_e50c7a72a351b4b9c49854ddb27ffb4c413cdaf4.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_db08cefe4b3b2cdcc780182577f38cf5388ec24d.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_90882e81f715a9f03d0e6c6ae001e37476783f62.1920x1080.jpg?t=1727793514",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116580/ss_d90fcbf8b2ddb8a9d76e3b71019645ce3feed290.1920x1080.jpg?t=1727793514"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/1116580/336558/f847c68991f8b747c487983774efeb712b600055/1751190716/hls_264_master.m3u8?t=1608645603",
+        "https://video.akamai.steamstatic.com/store_trailers/1116580/332875/0dc985235d677817780b7cddcfd66c1ccf4096cf/1751190713/hls_264_master.m3u8?t=1607644575"
+      ]
     },
     {
       "title": "Layers of Fear (2016)",
@@ -376,18 +467,17 @@
       "genres": "Приключенческие игры, Инди",
       "studios": "Bloober Team SA (Изд: Bloober Team SA)",
       "overview": "Психологический хоррор от первого лица с упором на атмосферу и сюжет. Исследуйте постоянно меняющийся викторианский особняк в роли художника, стремящегося завершить свой шедевр даже ценой собственного рассудка.",
-      "detailedDesc": "Легендарная игра, с которой все началось. Layers of Fear открывает успешную серию, и погружает в историю о безумии и одержимости, где вы играете за художника, который готов на все, чтобы завершить свой величайший шедевр.Блуждая по обветшалому дому художника, вы видите, как мир искажается, отражая его угасающий рассудок. Воспоминания сливаются в зловещие видения, комнаты становятся кошмарами, каждый новый шаг в пучину безумия ведет к истинной природе его шедевра, и к одержимости, погубившей его.Оригинальная Layers of Fear от мастеров ужаса из Bloober Team покорила сообщество своей атмосферой. Приготовьтесь к путешествию в глубины человеческого подсознания.Особенности игры:Психоделический хоррор – стоит отвести взгляд, как окружение начинает меняться, резонируя с хрупким рассудком художника. Викторианский сеттинг – игровой мир, вдохновленный шедеврами живописи, архитектуры и декора XIX века.Авторское и классическое искусство – визуальное и музыкальное оформление дополняют проработанные локации и сюжет игры.",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/library_600x900_2x.jpg?t=1771008004",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/page_bg_raw.jpg?t=1771008004",
       "steamAppId": "391720",
-      "price": "$1,25 / ~103 ₽ / 27 ₴ / 265 ₸",
+      "price": "$1,25 / ~104 ₽ / 27 ₴ / 265 ₸",
       "isFree": "false",
       "metacriticScore": "73",
       "metacriticUrl": "https://www.metacritic.com/game/pc/layers-of-fear?ftag=MCD-06-10aaa1f",
       "website": "http://layersoffear.com",
-      "dlcCount": "0",
+      "dlcCount": "2",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 8,
+      "id": 391720,
       "dateRequested": "17.10.2025",
       "status": "Пройдено",
       "ourRating": "7",
@@ -396,8 +486,19 @@
       "isAuction": false,
       "dateWatched": "23.03.2026",
       "datePriceUpdated": "06.12.2026",
-      "originalPrice": "$12,59 / ~1 042 ₽ / 279 ₴ / 2 650 ₸",
-      "discountPercent": 90
+      "originalPrice": "$12,59 / ~1 043 ₽ / 279 ₴ / 2 650 ₸",
+      "discountPercent": 90,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/ss_bd15c3e75837957b903ecf27145963b4a14d809e.1920x1080.jpg?t=1771008004",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/ss_ee4ebde0459e58cbc0eb53802a55e14596a3760b.1920x1080.jpg?t=1771008004",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/ss_6b9805ded2a4a3d160ee241fda1868139c59d8bb.1920x1080.jpg?t=1771008004",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/ss_c7fbc8c76e0adb4fc1531665840d8dc7031eff4b.1920x1080.jpg?t=1771008004",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/ss_01f4489c53e09505495f3de24bf9809e5aa3456c.1920x1080.jpg?t=1771008004",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391720/ss_008e00782daa1fd5abb3ed8883d063c68915e695.1920x1080.jpg?t=1771008004"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/391720/41641/a2dc5cd2e57f28bdb6a59249a400340ff0260cdd/1750524187/hls_264_master.m3u8?t=1447377696"
+      ]
     },
     {
       "title": "Clair Obscur: Expedition 33",
@@ -407,18 +508,17 @@
       "genres": "Экшены, Ролевые игры",
       "studios": "Sandfall Interactive (Изд: Kepler Interactive)",
       "overview": "Возглавьте Экспедицию 33 и уничтожьте Художницу, чтобы она никогда больше не смогла нарисовать смерть. Исследуйте мир чудес, созданный на основе Прекрасной эпохи Франции, и побеждайте уникальных врагов в пошаговой ролевой игре с механикой реального времени.",
-      "detailedDesc": "Издание Digital Deluxe EditionВ состав Deluxe Edition входят:Основная игра Clair Obscur: Expedition 33“Цветочная” коллекция – шесть нарядов и причесок, вдохновленных Цветами Люмьера, а также шесть дополнительных вариаций костюмов в стиле “Гоммаж”. По одному на каждого игрового персонажа.“Свет” – Индивидуальный наряд для Маэль“Тень” – Индивидуальный наряд для ГюставаОб игреРаз в год Художница просыпается и рисует на Монолите. Выводит свое проклятое число. И каждый, чей возраст больше этого числа, обращается в дым и угасает. Каждый год число уменьшается. Уже завтра она проснется и напишет цифру «33». Мы отправляемся в последнюю экспедицию, чтобы уничтожить Художницу.Мы — Экспедиция 33.Clair Obscur: Expedition 33 — это новая пошаговая ролевая игра с уникальной механикой реального времени, от которой невозможно оторваться. Исследуйте мир, созданный на основе Прекрасной эпохи Франции, и сражайтесь с опасными врагами.В этой новой JRPG действия в реальном времени дополняют классические пошаговые бои. Создайте уникальную экспедицию, используя разнообразное снаряжение, навыки, параметры и взаимодействия между ее участниками. Выполняйте уклонения, парируйте и наносите контрудары в реальном времени, собирайте комбо, осваивая ритмы атак, и нацеливайтесь на слабые места противника, используя систему прицеливания.Остался всего год. Присоединяйтесь к Гюставу, Маэль и другим участникам экспедиции в отчаянном путешествии, чтобы разорвать порочный круг смерти, созданный Художницей. Пройдите по следам предыдущих экспедиций и узнайте их судьбу. Познакомьтесь с участниками Экспедиции 33, которым предстоит работать вместе ради достижения их цели.Исследуйте чарующий мир, населенный сюрреалистическими врагами. Путешествуя по захватывающим пейзажам, от острова Многоликого до Забытого поля боя, открывайте скрытые задания и разгадывайте тайны. Находите союзников среди существ из легенд и встречайте уникальных компаньонов, используйте новые способы передвижения и раскрывайте тайные места на карте.Познакомьтесь с дебютной игрой от Sandfall Interactive, созданной на базе Unreal Engine 5. Вас ждут потрясающая графика и трогательный саундтрек.",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/8b21381a43ac5a535a838f723815f8fe14ceaf7c/library_600x900_2x.jpg?t=1794930905",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/page_bg_raw.jpg?t=1782830877",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/page_bg_raw.jpg?t=1794930905",
       "steamAppId": "1903340",
       "price": "$33,59 / 3 359 ₽ / 1 439 ₴ / 16 800 ₸",
       "isFree": "false",
       "metacriticScore": "91",
       "metacriticUrl": "https://www.metacritic.com/game/pc/clair-obscur-expedition-33?ftag=MCD-06-10aaa1f",
       "website": "https://www.expedition33.com/",
-      "dlcCount": "0",
+      "dlcCount": "4",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 9,
+      "id": 1903340,
       "dateRequested": "18.10.2025",
       "status": "Пройдено",
       "ourRating": "1000",
@@ -475,7 +575,25 @@
             "unlockTime": 1780572843
           }
         ]
-      }
+      },
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_e49800e906e8a0f00707458c836567c933603bac.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_b8089016095e6a16e324a59c45b2f24a439bd0b3.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_8439c07d7b1f2fcfc6449db5f051f8d0867f4785.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_9e050e6a61a4d9f4fe54bc62c8c73da38e9a63b0.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_d3a10809f5cc2a8df7773f41acd1493f4fb900ec.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_ec16f873c7d14fc4a4f17966b25f9712dc486b4a.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_c130295c9e1169dc0c63eaae0618e64d06a88c92.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_0902af724ac45a9093dee022a7893dc50cbf555e.1920x1080.jpg?t=1794930905",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_49ba857fef972f2584e41fa0b46cddbcda8aa30f.1920x1080.jpg?t=1794930905"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/1903340/876247/5c4709c3a98d932003a6b85bd5e4bfcd6a777e7a/1748581603/hls_264_master.m3u8?t=1745478082",
+        "https://video.akamai.steamstatic.com/store_trailers/1903340/813805/a49be4aac940b236f9dadcf3e82021294d40dd8d/1748581548/hls_264_master.m3u8?t=1737713984",
+        "https://video.akamai.steamstatic.com/store_trailers/1903340/772894/ee2b4b3a6b5584f2e25208ceffe6048f2d771803/1748581546/hls_264_master.m3u8?t=1737657533",
+        "https://video.akamai.steamstatic.com/store_trailers/1903340/711794/198882dd1d8c86b7c6e3c5940d768b827a539381/1748581546/hls_264_master.m3u8?t=1718018683"
+      ]
     },
     {
       "title": "Cult of the Lamb",
@@ -485,7 +603,6 @@
       "genres": "Экшены, Приключенческие игры, Инди, Стратегии",
       "studios": "Massive Monster (Изд: Devolver Digital)",
       "overview": "Взращивайте собственный культ в землях лжепророков, совершайте походы по таинственным уголкам леса, объединяйте вокруг себя верных последователей и несите своё слово в массы, чтобы сделать свой культ единственным.",
-      "detailedDesc": "Cult of the Lamb: Нечестивый союзЕретики становятся всё коварнее. Чтобы противостоять им, ягнёнку нужен помощник, поэтому в расширении «Нечестивый союз» для Cult of the Lamb добавится второй игровой персонаж: коза! Это порочное создание, рождённое во грехе, придёт на зов крови и присоединится к ягнёнку в игре по локальной сети, чтобы покорять земли древней веры, искоренять ересь, строить поселение и копить силы вместе. И это ещё не всё. В игре появится не только совместный режим для двоих игроков, но и новые карты, реликвии, постройки, руна, особенности последователей, поручения и многое другое!Беда не приходит однаПройдите игру от начала до конца вдвоём по локальной сети, распределив между собой роли ягнёнка и козы. В этом режиме меняются правила мини-игр, таких как рыбалка и кости, а во время походов появляется новое оружие, карты Таро, проклятия и реликвии.Культ личностиРасширение «Нечестивый союз» наделяет последователей новыми особенностями, делая их самобытнее, своенравнее и экспрессивнее. Они могут мучиться бессонницей, освобождать друзей из тюрьмы, впадать в ступор после воскрешения, страдать от скверны — и это лишь некоторые из особенностей, которыми будут обладать те, кто появится в вашем поселении.Упоение властьюВзгляните на походы с новой стороны, опробовав бесподобные реликвии и карты Таро из расширения «Нечестивый союз», — часть из них была создана специально для совместного режима. Ягнёнок и коза могут меняться оружием, становиться сильнее друг рядом с другом и даже наносить критический урон при одновременных ударах. Те, кто играет в одиночку, тоже найдут для себя немало интересного среди новых способностей и умений.Cult of the Lamb: Sins of the FleshLammet visar vägen och följeslagarna följer efter i Sins of the Flesh, en gratis innehållsexpansion för Cult of the Lamb.När dina följeslagare njuter av världsliga nöjen kan du välja deras ståtliga anpassningsbara kläder och låta dem frossa på Drinkhouse [dryckeshuset]. Vad kan kläckas ur det mystiska ägget? Utöver ett nytt nivåsystem, ny mekanik, nya uppdrag och allmänna förbättringar har lammet upptäckt ett nytt stridsvapen för att spränga den gamla trons kättare i luften. Den här kraften kan bli din om du ger efter för köttets synder.Synder och lärjungarNya progressionssystem ger mer djup och komplexitet när du leder Cult of the Lamb. Genom att följa syndernas väg kan dina följeslagare njuta av frosseriritualer, flotta byggnader och vredgade doktriner. Bjud in dina mest lojala följeslagare till den inre cirkeln av lärjungar, ett omarbetat nivåsystem för följeslagarnas utveckling.Bättre sektlivGlänsande bajs, ödesdigra kvastar och större, bättre byggnader förbättrar det hektiska sektlivet. Glänsande bajs har specialeffekter, bland annat att ge fruktbara grödor och XP till din kvast. Om du höjer nivån på din kvast blir sysslorna snabbare och mer effektiva. För att förbättra automatiseringen finns det också en ny nivå för Janitor Station [vaktmästarstationen] och Storage Structures [förrådsstrukturerna] så att dina följeslagare kan ta bättre hand om sig själva.Sikta och skjutSkjut kättare med det nya vapnet Blunderbuss [muskedunder]. När det är laddat gör det stor skada på nära håll och ger dina korståg en ny stridsstil. Om du laddar det ännu mer med en tung attack kan du sikta på att pricka fiender från långt håll.Kläder, avkommor och anpassning!Var och en av dina kultister kan visa upp sitt följeslagarmode i den nya Tailor building [skräddarbyggnaden]. När den är upplåst kan varje kultist bära sina kläder, med 23 olika stilar att välja mellan. Men din kult blir ännu mer unik. När två följeslagare älskar varandra väldigt mycket hittar de kanske ett ägg. Vårda det så att det kläcks och ta sedan hand om avkomman så att den kan svära sin trohet till din kult!Cult of the Lamb: Relics of the Old FaithЯгнёнку предстоит заботиться о процветании своего поселения, благоденствии своих последователей и сохранении своей власти в бесплатном расширении «Реликвии древней веры». Получайте новые способности, знакомьтесь с новыми таинственными персонажами и проходите новые захватывающие испытания, чтобы взращивать свой культ.Помогите ягнёнку сразить тех, кто угрожает культу, и раскрыть тайны, которые хранят земли древней веры. Новые строения сделают жизнь ваших последователей ещё более комфортной, а новые боевые способности обеспечат вам победу над еретиками. Узнайте больше о древней вере в этом глобальном расширении, чтобы стать таким божеством, каким вы всегда хотели.Новая боевая системаВ этом расширении как новички, так и опытные игроки получат больше возможностей для исследования подземелий. Реликвии наделят ягнёнка новыми способностями, каждый вид оружия позволит выполнять тяжёлые удары, а новые предметы сделают походы ещё более кровавыми и увлекательными.Новая жизнь после победы над смертьюИспытания ягнёнка продолжатся даже после завершения истории. Регионы леса преобразятся, появятся новые загадочные персонажи, а сражения с боссами станут испытанием даже для владыки смерти. Также можно будет, помимо прочего, открывать новые руна, получать облики для последователей и провозглашать невыбранные заповеди.Новые испытанияЗакалённые в бою божества получат возможность проверить себя в новых игровых режимах, таких как «Битвы с боссами» и «Одна жизнь». Они станут доступны после победы над последним боссом.Об игреВ Cult of the Lamb вы окажетесь в роли одержимого ягнёнка, спасённого от гибели жутким незнакомцем. Чтобы вернуть долг своему спасителю, вам придётся найти ему верных последователей. Взращивайте собственный культ в землях лжепророков, совершайте походы по таинственным уголкам леса, объединяйте вокруг себя верных последователей и несите своё слово в массы, чтобы сделать свой культ единственным.СОБЕРИТЕ СВОЮ ПАСТВУСобирайте ресурсы и используйте их для возведения построек, проводите темные ритуалы, чтобы задобрить богов, и укрепляйте веру своей паствы с помощью проповедей.СОКРУШАЙТЕ НЕВЕРНЫХИсследуйте просторы произвольно генерируемого мира, сражайтесь с полчищами врагов и уничтожайте лидеров враждебных культов, чтобы поглотить их силу и утвердить господство собственного культа.НЕСИТЕ СВОЕ СЛОВООбучите свою паству и отправляйтесь в путешествие, чтобы раскрыть секреты четырёх таинственных регионов. Проводите чистку неверных и мистические ритуалы, несите просветление в массы и станьте могущественным богом-агнцем.",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/e2e2cf16f2bffc9f4cb22d952442d328f48e908d/library_capsule_2x.jpg?t=1786554901",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/page_bg_raw.jpg?t=1786554901",
       "steamAppId": "1313140",
@@ -494,9 +611,9 @@
       "metacriticScore": "82",
       "metacriticUrl": "https://www.metacritic.com/game/pc/cult-of-the-lamb?ftag=MCD-06-10aaa1f",
       "website": "http://cultofthelamb.com",
-      "dlcCount": "0",
+      "dlcCount": "7",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 10,
+      "id": 1313140,
       "dateRequested": "19.10.2025",
       "status": "Пройдено",
       "ourRating": "9",
@@ -553,7 +670,25 @@
             "unlockTime": 1769695474
           }
         ]
-      }
+      },
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_3bda2c2e740660fcde8c42eafab4cb7574ab54e6.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_805babf3c8dec217798c836daea48a63b47c192b.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_b26625d6f64a739ed1ddf832a5d26b665ab0619f.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_90f238e89ab4c4500d3baee273419bd23f8e5f84.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_f4ca3fd0416c3f41c57bc3809bb45f8f20e684ec.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_566aecf445ab0448191f1996600fd7ec80d0a0d7.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_1ffa960f90ddf6d19e08e1a1132f1b5d5c3984bd.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_468acea830d216876979ff7cf0443a0a226e79da.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_5b3ceefeff8c3ceb9d7ca08e82af8dd5c3ea57b1.1920x1080.jpg?t=1786554901",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_51a91a5ffeeb78935b455ce53ccf9149a913cec1.1920x1080.jpg?t=1786554901"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/1313140/739299/44677940efbc210f65d05893125c9fbdb4d31fbe/1750671650/hls_264_master.m3u8?t=1723478272",
+        "https://video.akamai.steamstatic.com/store_trailers/1313140/650198/ef97b1dc36133191fefbbfc368742ac28f46b6b3/1750671649/hls_264_master.m3u8?t=1705424512",
+        "https://video.akamai.steamstatic.com/store_trailers/1313140/487074/8273bc686e5f6154bd4db6adacf13d424bd7cf52/1750671628/hls_264_master.m3u8?t=1660237676",
+        "https://video.akamai.steamstatic.com/store_trailers/1313140/560846/74ac5ed5f439eaf8348f54ce6d97687bd21d5240/1750671638/hls_264_master.m3u8?t=1682354890"
+      ]
     },
     {
       "title": "DARK SOULS™ III",
@@ -563,7 +698,6 @@
       "genres": "Экшены",
       "studios": "FromSoftware, Inc. (Изд: FromSoftware, Inc., Bandai Namco Entertainment)",
       "overview": "Dark Souls продолжит испытывать игроков на прочность в новой главе знаменитой серии, собравшей множество наград и определившей лицо жанра. Соберитесь с духом и погрузитесь во тьму!",
-      "detailedDesc": "Reviews and AccoladesDark Souls 3 — идеальная квинтэссенция всех игр серии.10/10 - Igromania.ru\tБыстрая боевая система, вариативность ситуаций,  вместе с роскошными локациями, жуткими противниками, эпичными боссами формируют одну из главных игр за последние годы, которую ни в коем случае нельзя пропускать.9/10 - Gamemag.ruОб игреКупите сезонный пропуск DARK SOULS™ III и получите все дополнительные материалы!Лучшая ролевая игра 2015 года по версии GamesCom.DARK SOULS™ III испытает вас на прочность в новой главе саги, определившей лицо жанра.Огонь гаснет, мир обращается в руины, и вам предстоят сражения с еще более колоссальными врагами. Традиционная мрачная и атмосфера, напряженные битвы и еще более динамичный геймплей.Лишь угли тлеют во мраке... Соберитесь с духом и погрузитесь во тьму!",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/library_600x900_2x.jpg?t=1748630784",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/page_bg_raw.jpg?t=1748630784",
       "steamAppId": "374320",
@@ -572,9 +706,9 @@
       "metacriticScore": "89",
       "metacriticUrl": "https://www.metacritic.com/game/pc/dark-souls-iii?ftag=MCD-06-10aaa1f",
       "website": "",
-      "dlcCount": "0",
+      "dlcCount": "3",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 11,
+      "id": 374320,
       "dateRequested": "20.10.2025",
       "status": "Бросила",
       "ourRating": "5",
@@ -631,7 +765,25 @@
             "unlockTime": 1782380237
           }
         ]
-      }
+      },
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_5efd318b85a3917d1c6e717f4cb813b47547cd6f.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1c0fa39091901496d77cf4cecfea4ffb056d6452.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_1318a04ef11d87f38aebe6d47a96124f8f888ca8.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_61524dee9ebf72d462638f21adbbbea4c93d791d.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_fe1dc6761a9004aa39c2e6e62181593b7263edf9.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_27397db724cfd5648655c1056ff5d184147a4c50.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_da36c88ae35d4f20c9d221a79592b31c080521d2.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_12c4d9a3c04d6d340ffea9335441eb2ad84e0028.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_701aa9c2f62f458fd3c9a2bd9561ad5e7f41f662.1920x1080.jpg?t=1748630784",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/ss_975ca4966b9b627f8d9bb0d2c9b6743dfceac6da.1920x1080.jpg?t=1748630784"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/374320/56808/0af7e6e54ad977d6c9a83cbe2d4fe5a763a70f02/1750520236/hls_264_master.m3u8?t=1700587302",
+        "https://video.akamai.steamstatic.com/store_trailers/374320/55428/fc8f93e8d5679a0be136b373937bb2a6e544ef7c/1750520226/hls_264_master.m3u8?t=1700587320",
+        "https://video.akamai.steamstatic.com/store_trailers/374320/52844/4a76b71611717933d3e51dcbeba07f7716bbbfed/1750520155/hls_264_master.m3u8?t=1700587324",
+        "https://video.akamai.steamstatic.com/store_trailers/374320/48799/c45aff58408eb417ba1bd2a62cf9e20fdfce68c6/1750520152/hls_264_master.m3u8?t=1700587342"
+      ]
     },
     {
       "title": "The Evil Within",
@@ -641,18 +793,17 @@
       "genres": "Экшены",
       "studios": "Tango Gameworks (Изд: Bethesda Softworks)",
       "overview": "Новый проект от создателя легендарной серии Resident Evil Синдзи Миками и талантливой команды разработчиков Tango Gameworks, The Evil Within - настоящее воплощение жанра Survival Horror. Мир перевернется с ног на голову, увлекая вас в коварное хитросплетение интриг и непрекращающуюся череду кошмаров. Сможете ли вы разорвать порочный круг?",
-      "detailedDesc": "ОПИСАНИЕ ИГРЫ:Новый проект от создателя легендарной серии Resident Evil Синдзи Миками и талантливой команды разработчиков Tango Gameworks, The Evil Within - настоящее воплощение жанра Survival Horror. Мир перевернется с ног на голову, увлекая вас в коварное хитросплетение интриг и непрекращающуюся череду кошмаров. Сможете ли вы разорвать порочный круг? Новейшие технологии освещения и анимации, доступные благодаря движку id Tech 5, окружат вас реалистичными порождениями больной фантазии и заставят испытать по-настоящему животный страх. СЮЖЕТ:Расследуя кровавое убийство, детектив Себастьян Кастелланос и его товарищи сталкиваются с таинственной и могущественной силой. Вызванный на место преступления полицейский наряд оказывается зверски перебит, а сам Себастьян попадает в засаду и приходит в себя в чудовищном, безумном мире, где невероятно уродливые создания бродят среди мертвецов. Задача Себастьяна – не сгинуть бесследно в мире ожившего страха и узнать, что за темная сила стоит за происшедшим. ОСНОВНЫЕ ОСОБЕННОСТИ:Возвращение к истокам жанраСиндзи Миками – родоначальник жанра Survival Horror. Созданный им сюжет пугает и завораживает одновременно. Тревога и страх непрерывно нарастают по мере того, как вы исследуете насквозь искаженный мир игры. Герою предстоит бороться за свою жизнь, используя ограниченный арсенал возможностей. Жгучая смесь боевика и триллера заставит вас испытать ужас  самой высокой пробы.Коварные ловушки и чудовищные противникиНевероятные ужасы, жестокие ловушки и дьявольские механизмы, - все это будет стоять на пути героя к спасению. Но зло может и должно быть обращено против себя – толпы смертоносных врагов сами будут повержены адскими изобретениями воспаленного сознания. Неведомая опасность, невиданный мирЗыбкий мир игры постоянно искажается и меняется, порождая все новые ужасы. Стены, коридоры, двери и даже целые здания могут внезапно трансформироваться, сбивая героя с толку и все дальше заманивая в мир, где ни в чем нельзя быть уверенным.Возрождение жанраИскусно проработанный пейзаж, постоянное чувство страха и запутанная сюжетная линия, - все это создает неповторимый мир игры, который от начала и до конца держит вас на пике напряжения. Сможете ли вы преодолеть самого главного врага: нечеловеческий ужас, пожирающий вас изнутри?",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/library_600x900_2x.jpg?t=1750783780",
       "backdrop": "https://store.akamai.steamstatic.com/images/storepagebackground/app/268050?t=1750783780",
       "steamAppId": "268050",
-      "price": "$19,99 / ~1 655 ₽ / 520 ₴ / 6 710 ₸",
+      "price": "$19,99 / ~1 656 ₽ / 520 ₴ / 6 710 ₸",
       "isFree": "false",
       "metacriticScore": "68",
       "metacriticUrl": "https://www.metacritic.com/game/pc/the-evil-within?ftag=MCD-06-10aaa1f",
       "website": "http://www.theevilwithin.com",
-      "dlcCount": "0",
+      "dlcCount": "4",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 12,
+      "id": 268050,
       "dateRequested": "21.10.2025",
       "status": "Пройдено",
       "ourRating": "6",
@@ -709,7 +860,25 @@
             "unlockTime": 1782816749
           }
         ]
-      }
+      },
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_1322e5344c6bdfc04571418252d12e8dfe0dbf03.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_c24855357d250b23a1912ed85fc126451e188284.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_fa65fd3c1d5ee8dedf67f0ad1b2df828c33ecc99.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_86018e7dcb5f785aa9b8cfe4ecb75fbec52953ba.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_a46ff1aaa4a4b24cd6bc0c44d78b171a7484c5bb.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_d41229c79c20148d15e701cee64f9c73352de644.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_c8492181d8a1894a03199411c5be1484d67fdaef.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_458a0e1b716b097937d0a599b0bf37a118021a51.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_1a9f96188105794239ba04bea0e96783125a144b.1920x1080.jpg?t=1750783780",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/ss_bb0857b8cffc70fbfc561dca7daa316c973dba9e.1920x1080.jpg?t=1750783780"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/268050/26277/a68ecd56544af4cd4b76170a91bdbcb37f88c185/1750499143/hls_264_master.m3u8?t=1447364179",
+        "https://video.akamai.steamstatic.com/store_trailers/268050/26276/03e38bbe00dc1d4945760ffdaa7311cdd731584e/1750499120/hls_264_master.m3u8?t=1447364179",
+        "https://video.akamai.steamstatic.com/store_trailers/268050/24606/495dcc8dac97851dad72b4be8fc4f0f99654ded9/1750499120/hls_264_master.m3u8?t=1447363436",
+        "https://video.akamai.steamstatic.com/store_trailers/268050/24602/d19b62c86459e66dafd8eb3f5a4bcb32eea9797a/1750499118/hls_264_master.m3u8?t=1447363434"
+      ]
     },
     {
       "title": "ORDER 13",
@@ -829,7 +998,7 @@
       "burned": false,
       "isAuction": false,
       "datePriceUpdated": "06.12.2026",
-      "originalPrice": "$59,99 / ~4 965 ₽ / 2 599 ₴ / 29 999 ₸",
+      "originalPrice": "$59,99 / ~4 968 ₽ / 2 599 ₴ / 29 999 ₸",
       "discountPercent": 75,
       "screenshots": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
@@ -996,7 +1165,6 @@
       "genres": "Приключенческие игры",
       "studios": "Tarsier Studios (Изд: BANDAI NAMCO Entertainment)",
       "overview": "Little Nightmares – это мрачная сказка, которая заставит вас вспомнить свои детские кошмары. Помогите Шестой выбраться из Чрева – подводного судна, полного жутких существ, ищущих, чем бы поживиться.",
-      "detailedDesc": "PC Enhanced Edition ✨Gameguru.ru\t\t85/100\tLittle Nightmares — это качественный ужастик, после которого вас ещё долго будут мучать ночные кошмарыStratege.ru\t\t85/100\tLittle Nightmares — это микрошедевр, который зацепит любителей хорроров и необычных историй.Gamemag.ru\t\t8,0/10\t Little Nightmares получилась очень атмосферным стелс-приключением с великолепной графикой, интересной главной героиней, странным миром и отличной музыкой.Специальное изданиеВ НАБОР ВХОДЯТ:- Little Nightmares™- Little Nightmares™ Secrets of The Maw Expansion PassОб игреСерия Little Nightmares захватывает миллионы игроков по всему миру с 2017 года. Пришла и ваша очередь попытаться пережить первую игру в самой очаровательной хоррор-серии в истории.Примерьте на себя роль Шестой — одинокой девочки, потерявшейся в глубинах огромного корабля под названием «Чрево» и окруженной опасными искаженными версиями взрослых. Сделайте все возможное, чтобы сбежать, иначе вас ждет чудовищная судьба.СМОТРИТЕ ПО СТОРОНАМВы просыпаетесь в сырой, темной каюте, а с собой у вас только латунная зажигалка. Вы не помните, как сюда попали, но понимаете, что вам грозит опасность. Чтобы выбраться, вам придется вооружиться внимательностью и смекалкой.НАЙДИТЕ МАРШРУТ ДЛЯ ПОБЕГАЭтот мир не предназначен для детей, но ваш малый рост может стать преимуществом, если будете действовать с умом. Карабкайтесь по ящикам и полкам, чтобы найти слишком тесные для взрослых проходы сквозь «Чрево», и, может быть, вы вам удастся избежать опасности... по крайней мере, на время.ПРЯЧЬТЕСЬ ОТ ЖИТЕЛЕЙДети нужны обитателям «Чрева» только для одной цели. Если вы не хотите, чтобы эта участь постигла и вас, готовьтесь прятаться и красться. Иногда жителей можно отвлечь и убежать. Если же будете шуметь и привлечете их внимание — их уже не остановить.БЕГИТЕИногда единственный выбор — бежать. Если вы сможете остаться в живых и добраться до безопасного места — вам повезло.Сумеете ли вы выбраться из «Чрева» на свободу? Шестая рассчитывает на вас. Удачи, малышка.",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/61f07d0288ff0d62cfb718dcab0a0eb33d9241c0/library_capsule_2x.jpg?t=1773135169",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/61b12d0ab0f1b312f863e33776b58050837fcf38/page_bg_raw.jpg?t=1773135169",
       "steamAppId": "424840",
@@ -1005,9 +1173,9 @@
       "metacriticScore": "81",
       "metacriticUrl": "https://www.metacritic.com/game/pc/little-nightmares?ftag=MCD-06-10aaa1f",
       "website": "http://www.little-nightmares.com",
-      "dlcCount": "0",
+      "dlcCount": "9",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9516543b-5c76-45bf-9c93-4dc2a25939c8-profile_image-600x600.png",
-      "id": 1,
+      "id": 424840,
       "dateRequested": "10.10.2025",
       "status": "Пройдено",
       "ourRating": "10",
@@ -1019,7 +1187,25 @@
       "isTop": true,
       "topRank": 0,
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/8942672a817424d426e65ade0253e428a3f449ee/ss_8942672a817424d426e65ade0253e428a3f449ee.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/659c0e9407e6886ed3e27320db598274c0e352a2/ss_659c0e9407e6886ed3e27320db598274c0e352a2.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/24d7518ab72df4608de04f4ad4bc04ee479e3911/ss_24d7518ab72df4608de04f4ad4bc04ee479e3911.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/351e2a93274cadae4952a1d05847c9a4ea723129/ss_351e2a93274cadae4952a1d05847c9a4ea723129.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/f44ce606d6d5cb2c2d04c32488c3c751bfb3747c/ss_f44ce606d6d5cb2c2d04c32488c3c751bfb3747c.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/9e419d670f0e7887e06180f5333e3582b3b41c8e/ss_9e419d670f0e7887e06180f5333e3582b3b41c8e.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/c4f1d9bc136530748c244f6ff217c58472e86f66/ss_c4f1d9bc136530748c244f6ff217c58472e86f66.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/fb2d90eee30e81b055f105f2250cd4db4ebd2224/ss_fb2d90eee30e81b055f105f2250cd4db4ebd2224.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/18d77bf3b77f97bcf614f6b8716775b04b0c0b90/ss_18d77bf3b77f97bcf614f6b8716775b04b0c0b90.1920x1080.jpg?t=1773135169",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/5eb2cbdb54a15773baa3d97df21434c1116cefae/ss_5eb2cbdb54a15773baa3d97df21434c1116cefae.1920x1080.jpg?t=1773135169"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/424840/127254/7ce709c8815248f5d6729efcedca0cd26d2eada1/1750529308/hls_264_master.m3u8?t=1507652098",
+        "https://video.akamai.steamstatic.com/store_trailers/424840/99864/a027b8bf067c3d43e541390d300fcfc4a14389e9/1750529306/hls_264_master.m3u8?t=1493296044",
+        "https://video.akamai.steamstatic.com/store_trailers/424840/86896/b3bbb54811d147c17f29bbb942fa0f8f43958551/1750529209/hls_264_master.m3u8?t=1484668783",
+        "https://video.akamai.steamstatic.com/store_trailers/424840/67636/4d0c6a662f500ef8569a7a3672be3729de125b4d/1750529199/hls_264_master.m3u8?t=1484705360"
+      ]
     },
     {
       "id": 4098030,
@@ -1028,7 +1214,7 @@
       "status": "В очереди",
       "steamAppId": "4098030",
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/a891048b4f63e22a03bee23ea0a4264bbf1a24f2/library_capsule_2x.jpg?t=1796122111",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/cde0188747f7b0fb2205b8e76722ce6da23b0a56/page_bg_raw.jpg?t=1784233305",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/015503202645429ffdadd404e7a9ae14e0147489/page_bg_raw.jpg?t=1796122111",
       "dateRequested": "01.12.2026",
       "year": "2026",
       "price": "$10,99 / 855 ₽ / 430 ₴ / 5 720 ₸",
@@ -1036,7 +1222,7 @@
       "studios": "Playstrom (Изд: SayGames)",
       "genres": "Экшены, Приключенческие игры, Симуляторы",
       "platforms": "Windows",
-      "overview": "Возглавь пункт выдачи будущего! Нанимай роботов, отправляй заказы дронами и побеждай конкурентов. Доставляй срочные грузы на собственном грузовике в каждый уголок солнечного Крейнлока.",
+      "overview": "Играй за руководителя обанкротившейся службы доставки из будущего. Выполняй всё сам или автоматизируй с помощью роботов и дронов. VIP-клиенты, черный рынок, пакости конкурентов, гонки на фургонах - это лишь малая часть живого города, который хранит в себе немало секретов.",
       "metacriticScore": "Нет оценок",
       "metacriticUrl": "",
       "website": "https://say.games/games/shipping-store-simulator-2037/",
@@ -1052,7 +1238,23 @@
       "isTop": false,
       "topRank": 0,
       "originalPrice": "",
-      "discountPercent": 0
+      "discountPercent": 0,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/73f787c14ddd391ea6d7693c42e429bb9d0e4088/ss_73f787c14ddd391ea6d7693c42e429bb9d0e4088.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/ef8eee3f8f6f07aff5f1807808a5bfce4a12e352/ss_ef8eee3f8f6f07aff5f1807808a5bfce4a12e352.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/c24a5e357d4b789aa71f4f14d1ff1dfb5aedc691/ss_c24a5e357d4b789aa71f4f14d1ff1dfb5aedc691.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/ece9ab0815123b539d3ca056cf65c4069f88c46e/ss_ece9ab0815123b539d3ca056cf65c4069f88c46e.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/15fc6d8e3764b39dea956eeae435d4794d013af2/ss_15fc6d8e3764b39dea956eeae435d4794d013af2.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/a596e7d2a56dcb49be76794ca73df1d7c9b803a0/ss_a596e7d2a56dcb49be76794ca73df1d7c9b803a0.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/31a80dbe63ab1e30a6955693ea65e7123fe124a4/ss_31a80dbe63ab1e30a6955693ea65e7123fe124a4.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/a62545e0e2297caebeee032b97f972fd4b51a9ef/ss_a62545e0e2297caebeee032b97f972fd4b51a9ef.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/79b480db43fd313ff720831f32eecd467a3232ea/ss_79b480db43fd313ff720831f32eecd467a3232ea.1920x1080.jpg?t=1796122111",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4098030/ae850ad765f48a46f774affadb53980cfc4c492a/ss_ae850ad765f48a46f774affadb53980cfc4c492a.1920x1080.jpg?t=1796122111"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/4098030/585473354/059b2225b2917ac6acac1b7191aa4f14fb204773/1791809383/hls_264_master.m3u8?t=1791985842",
+        "https://video.akamai.steamstatic.com/store_trailers/4098030/1704590170/0d73f6eb95c6c64f12d873b76ff5df20cd9369ff/1775490331/hls_264_master.m3u8?t=1775569778"
+      ]
     }
   ],
   "MadMan1408": [],
