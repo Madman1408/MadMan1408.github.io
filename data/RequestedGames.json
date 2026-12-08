@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "08.12.2026 10:05",
+    "lastUpdated": "08.12.2026 22:58",
     "isOnlineBtnVisible": true,
     "showRandomBtn": false,
     "randomExcludeStreamer": false,
@@ -722,7 +722,7 @@
       "steamProgress": {
         "owned": true,
         "playtimeHours": 13.6,
-        "playtime2WeeksHours": 2,
+        "playtime2WeeksHours": 0,
         "lastPlayed": "",
         "lastPlayedTs": 0,
         "unlockedCount": 8,
