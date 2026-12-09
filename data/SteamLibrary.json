@@ -5,7 +5,7 @@
     "ownGames": 227,
     "familyGames": 0,
     "hasFamilyGames": false,
-    "lastUpdated": "08.12.2026 10:05"
+    "lastUpdated": "09.12.2026 07:43"
   },
   "games": [
     {
@@ -794,7 +794,7 @@
       "steamProgress": {
         "owned": true,
         "playtimeHours": 13.6,
-        "playtime2WeeksHours": 2,
+        "playtime2WeeksHours": 0,
         "lastPlayed": "",
         "lastPlayedTs": 0,
         "unlockedCount": 8,
@@ -903,6 +903,63 @@
       }
     },
     {
+      "steamAppId": "220240",
+      "title": "Far Cry 3",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/library_600x900_2x.jpg?t=1785282057",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/c725e382eb20773deeba54cd172e163b0fa41387/library_hero_2x.jpg?t=1785282057",
+      "overview": "Примерьте на себя роль Джейсона Броди, застрявшего на островах Рук. Исследуйте тропический открытый мир, где царит беззаконие. Используйте мощный арсенал оружия для спасения друзей и побега из этой обители безумия в знаменитом напряженном шутере от первого лица.",
+      "isFamily": false,
+      "familyOwner": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 11.2,
+        "playtime2WeeksHours": 11.2,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 17,
+        "totalCount": 44,
+        "percent": 39,
+        "recentAchievements": [
+          {
+            "apiName": "FarCry3_Ach_9",
+            "name": "Выше воздушного змея",
+            "desc": "Доберитесь до Южного острова.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/f19f5321958e4b951a935282419d13e859522e81.jpg",
+            "unlockTime": 1796725347
+          },
+          {
+            "apiName": "FarCry3_Ach_16",
+            "name": "Прожигатель денег",
+            "desc": "Потратьте в магазине 5 000$.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/40b541f4a1303e626fa66afcfabf4a0654a4e351.jpg",
+            "unlockTime": 1796724230
+          },
+          {
+            "apiName": "FarCry3_Ach_8",
+            "name": "Привычная работа",
+            "desc": "Переживете атаку Васа.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/b82281c54dc969d10b0e55c869e50caf0c4c7158.jpg",
+            "unlockTime": 1796723824
+          },
+          {
+            "apiName": "FarCry3_Ach_7",
+            "name": "Я тебе говорил?",
+            "desc": "Узнайте, что такое безумие.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/fb77b9a7e1c20c16e9d907b364304af1baff6f7e.jpg",
+            "unlockTime": 1796385679
+          },
+          {
+            "apiName": "FarCry3_Ach_6",
+            "name": "Возврат Уолл-стрит",
+            "desc": "Спасите друга от пыток.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/5cfac618f452a18fd57cec811bd362ea35547ada.jpg",
+            "unlockTime": 1796382267
+          }
+        ]
+      }
+    },
+    {
       "steamAppId": "1458100",
       "title": "Cozy Grove",
       "year": "",
@@ -1005,63 +1062,6 @@
         "totalCount": 0,
         "percent": 0,
         "recentAchievements": []
-      }
-    },
-    {
-      "steamAppId": "220240",
-      "title": "Far Cry 3",
-      "year": "",
-      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/library_600x900_2x.jpg?t=1785282057",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/c725e382eb20773deeba54cd172e163b0fa41387/library_hero_2x.jpg?t=1785282057",
-      "overview": "Примерьте на себя роль Джейсона Броди, застрявшего на островах Рук. Исследуйте тропический открытый мир, где царит беззаконие. Используйте мощный арсенал оружия для спасения друзей и побега из этой обители безумия в знаменитом напряженном шутере от первого лица.",
-      "isFamily": false,
-      "familyOwner": "",
-      "steamProgress": {
-        "owned": true,
-        "playtimeHours": 8.9,
-        "playtime2WeeksHours": 8.9,
-        "lastPlayed": "",
-        "lastPlayedTs": 0,
-        "unlockedCount": 14,
-        "totalCount": 44,
-        "percent": 32,
-        "recentAchievements": [
-          {
-            "apiName": "FarCry3_Ach_7",
-            "name": "Я тебе говорил?",
-            "desc": "Узнайте, что такое безумие.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/fb77b9a7e1c20c16e9d907b364304af1baff6f7e.jpg",
-            "unlockTime": 1796385679
-          },
-          {
-            "apiName": "FarCry3_Ach_6",
-            "name": "Возврат Уолл-стрит",
-            "desc": "Спасите друга от пыток.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/5cfac618f452a18fd57cec811bd362ea35547ada.jpg",
-            "unlockTime": 1796382267
-          },
-          {
-            "apiName": "FarCry3_Ach_43",
-            "name": "Островной папарацци",
-            "desc": "Пометьте 25 врагов с помощью камеры (только для одиночной игры).",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/ebb922c166371beb8e193730af55636c454a8f37.jpg",
-            "unlockTime": 1796377941
-          },
-          {
-            "apiName": "FarCry3_Ach_5",
-            "name": "Руки прочь",
-            "desc": "Не дайте продать друга в рабство.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/f16ea2079f61a4ed8fdb649ecffcaaecadafcf82.jpg",
-            "unlockTime": 1796122844
-          },
-          {
-            "apiName": "FarCry3_Ach_21",
-            "name": "Все палки",
-            "desc": "Включите 9 радиовышек.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/b792915c0a739a0585917fc6c0ade610a60eb595.jpg",
-            "unlockTime": 1796120778
-          }
-        ]
       }
     },
     {
