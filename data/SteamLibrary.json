@@ -5,7 +5,7 @@
     "ownGames": 228,
     "familyGames": 0,
     "hasFamilyGames": false,
-    "lastUpdated": "11.12.2026 13:13"
+    "lastUpdated": "12.12.2026 13:31"
   },
   "games": [
     {
@@ -882,27 +882,6 @@
       }
     },
     {
-      "steamAppId": "1137300",
-      "title": "Sherlock Holmes Chapter One",
-      "year": "",
-      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137300/library_600x900_2x.jpg?t=1758522920",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137300/library_hero.jpg?t=1758522920",
-      "overview": "В детективном триллере, действие которого происходит на опасном экзотическом острове, молодой Шерлок Холмс расследует загадочную смерть матери и пытается найти своё место в жизни.",
-      "isFamily": false,
-      "familyOwner": "",
-      "steamProgress": {
-        "owned": true,
-        "playtimeHours": 11.4,
-        "playtime2WeeksHours": 0,
-        "lastPlayed": "",
-        "lastPlayedTs": 0,
-        "unlockedCount": 0,
-        "totalCount": 0,
-        "percent": 0,
-        "recentAchievements": []
-      }
-    },
-    {
       "steamAppId": "220240",
       "title": "Far Cry 3",
       "year": "",
@@ -913,14 +892,28 @@
       "familyOwner": "",
       "steamProgress": {
         "owned": true,
-        "playtimeHours": 11.2,
-        "playtime2WeeksHours": 8.1,
+        "playtimeHours": 12.9,
+        "playtime2WeeksHours": 9.8,
         "lastPlayed": "",
         "lastPlayedTs": 0,
-        "unlockedCount": 17,
+        "unlockedCount": 19,
         "totalCount": 44,
-        "percent": 39,
+        "percent": 43,
         "recentAchievements": [
+          {
+            "apiName": "FarCry3_Ach_10",
+            "name": "Глубокое прикрытие",
+            "desc": "Сохраните прикрытие во время допроса.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/57f79876f1fcb3969a70f049e3d201145ddac16f.jpg",
+            "unlockTime": 1796985576
+          },
+          {
+            "apiName": "FarCry3_Ach_34",
+            "name": "Обмен рецептами",
+            "desc": "Создайте 25 снадобий.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/3f16069f7db29d9eea1f70c5f357c464ce234d37.jpg",
+            "unlockTime": 1796982692
+          },
           {
             "apiName": "FarCry3_Ach_9",
             "name": "Выше воздушного змея",
@@ -941,22 +934,29 @@
             "desc": "Переживете атаку Васа.",
             "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/b82281c54dc969d10b0e55c869e50caf0c4c7158.jpg",
             "unlockTime": 1796723824
-          },
-          {
-            "apiName": "FarCry3_Ach_7",
-            "name": "Я тебе говорил?",
-            "desc": "Узнайте, что такое безумие.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/fb77b9a7e1c20c16e9d907b364304af1baff6f7e.jpg",
-            "unlockTime": 1796385679
-          },
-          {
-            "apiName": "FarCry3_Ach_6",
-            "name": "Возврат Уолл-стрит",
-            "desc": "Спасите друга от пыток.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/5cfac618f452a18fd57cec811bd362ea35547ada.jpg",
-            "unlockTime": 1796382267
           }
         ]
+      }
+    },
+    {
+      "steamAppId": "1137300",
+      "title": "Sherlock Holmes Chapter One",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137300/library_600x900_2x.jpg?t=1758522920",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1137300/library_hero.jpg?t=1758522920",
+      "overview": "В детективном триллере, действие которого происходит на опасном экзотическом острове, молодой Шерлок Холмс расследует загадочную смерть матери и пытается найти своё место в жизни.",
+      "isFamily": false,
+      "familyOwner": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 11.4,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 0,
+        "totalCount": 0,
+        "percent": 0,
+        "recentAchievements": []
       }
     },
     {
