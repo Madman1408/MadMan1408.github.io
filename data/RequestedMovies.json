@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "06.12.2026 16:46",
+    "lastUpdated": "13.12.2026 22:41",
     "isOnlineBtnVisible": true,
     "showRandomBtn": true,
     "randomExcludeStreamer": false,
@@ -250,7 +250,7 @@
       "cast": [
         {
           "name": "Мила Кунис",
-          "photo": "https://image.tmdb.org/t/p/w185/cJAHQWX9hVadDFx5WTSBIW0VjvP.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/6Lp9qPkMO740Hcp8NBYZZLWWvJF.jpg"
         },
         {
           "name": "Дэнни Мастерсон",
@@ -258,7 +258,7 @@
         },
         {
           "name": "Лора Препон",
-          "photo": "https://image.tmdb.org/t/p/w185/9NiIfFnm2bHfCuYOjkqj3ZQfWpd.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/l0IfCQKpTJfQlh045o69cH1BTVu.jpg"
         },
         {
           "name": "Уилмер Вальдеррама",
@@ -546,7 +546,7 @@
       ],
       "director": {
         "name": "Фрэнсис Форд Коппола",
-        "photo": "https://image.tmdb.org/t/p/w185/IwGgkmW6IoJ9vuNF0T9CU3FYUX.jpg"
+        "photo": "https://image.tmdb.org/t/p/w185/aKu99RyqE6Hoxu3d65YPqqG1fvW.jpg"
       },
       "trailer": "https://www.youtube.com/watch?v=9l-ViOOFH-s",
       "ageRating": "18+",
@@ -600,7 +600,7 @@
       "cast": [
         {
           "name": "Орсон Уэллс",
-          "photo": "https://image.tmdb.org/t/p/w185/p5JF3pnAHDy4JSNPJBatM5Ttdam.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/e9lGmqQq3EsHeUQgQLByo275hcc.jpg"
         },
         {
           "name": "Джозеф Коттен",
@@ -625,7 +625,7 @@
       ],
       "director": {
         "name": "Орсон Уэллс",
-        "photo": "https://image.tmdb.org/t/p/w185/p5JF3pnAHDy4JSNPJBatM5Ttdam.jpg"
+        "photo": "https://image.tmdb.org/t/p/w185/e9lGmqQq3EsHeUQgQLByo275hcc.jpg"
       },
       "trailer": "https://www.youtube.com/watch?v=HEl-4gE8PKY",
       "ageRating": "NR",
@@ -1442,8 +1442,8 @@
         }
       ],
       "director": {
-        "name": "中江功",
-        "photo": "https://image.tmdb.org/t/p/w185/hezvjThPiHQVaqRRJY32XGm5VWv.jpg"
+        "name": "平井秀樹",
+        "photo": ""
       },
       "trailer": "",
       "ageRating": "Нет данных",
@@ -1689,9 +1689,9 @@
       "budget": "4.000.000 $",
       "revenue": "4.257.354 $",
       "tmdbRating": "5.9",
-      "overview": "Озорная комедия состоит из четырех новелл (каждый из режиссеров сделал по одной), связанных одним героем — коридорным Тедом, вышедшим на работу накануне Нового года. Он попадает на шабаш ведьм, чуть не погибает от руки ревнивого мужа, еле уносит ноги от шаловливых детишек гангстера, принимает участие в странном пари эксцентричных господ. Но, несмотря на все сомнительные приключения, коридорный сохраняет невозмутимость в любых, самых невероятных ситуациях.",
+      "overview": "Четыре новеллы, связанные одним героем — коридорным Тедом, вышедшим на работу накануне Нового года. Он попадает на шабаш ведьм, чуть не погибает от руки ревнивого мужа, еле уносит ноги от шаловливых детишек гангстера и принимает участие в странном пари эксцентричных господ.",
       "poster": "https://image.tmdb.org/t/p/w500/biQ4DB2EGtEsE025mgyvGNTfpWy.jpg",
-      "tagline": "",
+      "tagline": "«Двенадцать эпатажных гостей. Четыре скандальные просьбы. И один-единственный коридорный, который в свой первый рабочий день попадёт в самую безумную новогоднюю ночь в своей жизни»",
       "backdrop": "https://image.tmdb.org/t/p/w1280/c1BaOxC8bo5ACFYkYYxL0bBWRaq.jpg",
       "cast": [
         {
@@ -1720,8 +1720,8 @@
         }
       ],
       "director": {
-        "name": "Allison Anders",
-        "photo": "https://image.tmdb.org/t/p/w185/tP9x5lWT4EofhiGITfnmmfpZShA.jpg"
+        "name": "Роберт Родригес",
+        "photo": "https://image.tmdb.org/t/p/w185/4Cwsa3PqeGRGtsgKoYOyxql0uUy.jpg"
       },
       "trailer": "https://www.youtube.com/watch?v=DBHLiYkG_m8",
       "ageRating": "R",
@@ -2831,7 +2831,7 @@
       "type": "Мультфильм",
       "runtime": "22 мин",
       "genres": "мультфильм, боевик и приключения, комедия, детский",
-      "studios": "🟢 Bohbot Communications, 🟢 DiC, 🟢 SEGA of America, 🟢 Reteitalia, 🟢 Gestevisión Telecinco S.A.",
+      "studios": "🟢 Bohbot Communications, 🟢 DiC, 🟢 Sega of America, 🟢 Reteitalia, 🟢 Gestevisión Telecinco S.A.",
       "budget": "0 $",
       "revenue": "0 $",
       "tmdbRating": "6.7",
@@ -3368,20 +3368,20 @@
       "episodes": 314,
       "frames": [
         "https://image.tmdb.org/t/p/w1280/6zzyWTu3p2Diztotbnb0kf128uo.jpg",
-        "https://image.tmdb.org/t/p/w1280/68yHuyqiCykShwYXeA3dKjI5tYz.jpg",
+        "https://image.tmdb.org/t/p/w1280/zNIS5Uz6MpplqE5yE3tuoTEHfpF.jpg",
         "https://image.tmdb.org/t/p/w1280/9D46nnJxmhL7CeBuU5R0Bq07BV6.jpg",
         "https://image.tmdb.org/t/p/w1280/8BPGi66pHTNybfkqX0lIdM4rnxT.jpg",
         "https://image.tmdb.org/t/p/w1280/c2CjuL5gPHSEBumrlsyZiMLAAMZ.jpg",
         "https://image.tmdb.org/t/p/w1280/mxAp0GvuGgrdNNGviBil6cyWpPf.jpg",
         "https://image.tmdb.org/t/p/w1280/7IBDc5TE9bZlEGxSa0smgnTb2a.jpg",
+        "https://image.tmdb.org/t/p/w1280/68yHuyqiCykShwYXeA3dKjI5tYz.jpg",
         "https://image.tmdb.org/t/p/w1280/5LDbPGp5a5qiFqtA0tsG4njPsqt.jpg",
         "https://image.tmdb.org/t/p/w1280/gDtQ33OieeSwMbW14eCbfCVRBhg.jpg",
         "https://image.tmdb.org/t/p/w1280/e005NYxorWKlbtFQ219pBB9ra85.jpg",
         "https://image.tmdb.org/t/p/w1280/jAxyymPJMsclJEipggyv79simwa.jpg",
         "https://image.tmdb.org/t/p/w1280/aI1ENnTaq0VsBsftYy1W9yToIHM.jpg",
         "https://image.tmdb.org/t/p/w1280/q26xDnYmSZfaAYON5ge2sav8fH7.jpg",
-        "https://image.tmdb.org/t/p/w1280/dpzNTrFcYvl3H5SJRuA8TAVYJ2L.jpg",
-        "https://image.tmdb.org/t/p/w1280/uAE2Uy10dgBz31mfFymRbKn8H5I.jpg"
+        "https://image.tmdb.org/t/p/w1280/dpzNTrFcYvl3H5SJRuA8TAVYJ2L.jpg"
       ]
     }
   ],
@@ -3902,7 +3902,7 @@
       "overview": "Действие картины разворачивается во время войны в Персидском заливе. Морской пехотинец Энтони Суоффорд - потомственный военный. После курса подготовки в специальном лагере его отправляют на Ближний Восток, где идут военные действия. Со снайперской винтовкой в руках и с тяжелым рюкзаком за плечами ему предстоит проделать нелегкий путь по пустыне, где нет спасения от невыносимой жары и иракских солдат, которые в любую минуту могут появиться на горизонте.",
       "poster": "https://image.tmdb.org/t/p/w500/jVmk7s2QVIOK7rnXsYL5ineaZDj.jpg",
       "tagline": "«Добро пожаловать в отстой»",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/bQ8fRUaitJvi54O2lUT6Ta7FVHK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pErKWYKT29CiNf9lif2o6lrSAhU.jpg",
       "cast": [
         {
           "name": "Джейк Джилленхол",
@@ -3917,16 +3917,16 @@
           "photo": "https://image.tmdb.org/t/p/w185/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
         },
         {
-          "name": "Scott MacDonald",
-          "photo": "https://image.tmdb.org/t/p/w185/pBXNUejSwDHfWCD9GgmvRbIPBdb.jpg"
+          "name": "Лукас Блэк",
+          "photo": "https://image.tmdb.org/t/p/w185/w2oImwC4Y0RDtyvaKGTCFCKsvwh.jpg"
         },
         {
-          "name": "Крис Купер",
-          "photo": "https://image.tmdb.org/t/p/w185/sJKghcu9wRDIvKM0cI7kqNXYRfS.jpg"
+          "name": "Brian Geraghty",
+          "photo": "https://image.tmdb.org/t/p/w185/4sqeUc4xYyzQ3Qpl5oxlQBTAAQk.jpg"
         },
         {
-          "name": "Лас Алонсо",
-          "photo": "https://image.tmdb.org/t/p/w185/nmgOd3X2Xn3jIp9OLCRJzLExRWN.jpg"
+          "name": "Джейкоб Варгас",
+          "photo": "https://image.tmdb.org/t/p/w185/hq5SIxyGHGTBCxc9LPpyeHmOjkU.jpg"
         }
       ],
       "director": {
@@ -3952,6 +3952,8 @@
       "seasons": 0,
       "episodes": 0,
       "frames": [
+        "https://image.tmdb.org/t/p/w1280/pErKWYKT29CiNf9lif2o6lrSAhU.jpg",
+        "https://image.tmdb.org/t/p/w1280/kMs0MbZyPXMycQZJhQeWfuSdzCv.jpg",
         "https://image.tmdb.org/t/p/w1280/bQ8fRUaitJvi54O2lUT6Ta7FVHK.jpg",
         "https://image.tmdb.org/t/p/w1280/iAO1fIRGsd4hDnwoAsxCg2qPCfH.jpg",
         "https://image.tmdb.org/t/p/w1280/i5mPIhHMxXbN6ZZeGuOgAvyeM9h.jpg",
@@ -3964,9 +3966,7 @@
         "https://image.tmdb.org/t/p/w1280/6trK8JCol2Yz6swVPGIePfK73Ec.jpg",
         "https://image.tmdb.org/t/p/w1280/5NWIyMahioowJnEPD4zxitIr7xn.jpg",
         "https://image.tmdb.org/t/p/w1280/feQ8CCmq6kOFZCxaie79xrh6YWE.jpg",
-        "https://image.tmdb.org/t/p/w1280/wmr8uiCDItY7xZl2dIfPOa402yq.jpg",
-        "https://image.tmdb.org/t/p/w1280/7oAL8B5snWY0ropFsnWixLAfR0u.jpg",
-        "https://image.tmdb.org/t/p/w1280/9aoDmjs57uavda23seVZMdKCKBx.jpg"
+        "https://image.tmdb.org/t/p/w1280/wmr8uiCDItY7xZl2dIfPOa402yq.jpg"
       ]
     }
   ],
@@ -3977,7 +3977,7 @@
       "type": "Фильм",
       "runtime": "2 ч 22 мин",
       "genres": "комедия, драма, мелодрама",
-      "studios": "🟢 Paramount Pictures, 🟢 The Steve Tisch Company, 🟢 Wendy Finerman Productions",
+      "studios": "🟢 Paramount Pictures, 🟢 The Steve Tisch Company, 🟢 Wendy Finerman Productions, 🟢 South Side Amusement Company",
       "budget": "55.000.000 $",
       "revenue": "677.387.716 $",
       "tmdbRating": "8.5",

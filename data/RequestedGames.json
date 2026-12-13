@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "13.12.2026 17:46",
+    "lastUpdated": "13.12.2026 22:41",
     "isOnlineBtnVisible": true,
     "showRandomBtn": false,
     "randomExcludeStreamer": false,
@@ -190,8 +190,8 @@
       "genres": "Приключенческие игры, Инди",
       "studios": "MoonHood (Изд: Fast Travel Games)",
       "overview": "Встречайте The Midnight Walk, новое инди-приключение от авторов Lost in Random. Подружитесь с одиноким фонарем и осветите себе путь по чудесному и ужасному миру. Обхитрите монстров и изучите жуткие детали ландшафта, созданного вручную из настоящей глины и анимированного покадрово.",
-      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/library_600x900_2x.jpg?t=1768295345",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/page_bg_raw.jpg?t=1768295345",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/library_600x900_2x.jpg?t=1796653695",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/page_bg_raw.jpg?t=1796653695",
       "steamAppId": "2863640",
       "price": "$14,49 / 1 100 ₽ / 600 ₴ / 7 600 ₸",
       "isFree": "false",
@@ -259,11 +259,11 @@
         ]
       },
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f777ffd192373ef00a5d863436b521380bbbee37.1920x1080.jpg?t=1768295345",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f7faf1d663763b3a37ec51f9a3a0e1ee7c55c2ab.1920x1080.jpg?t=1768295345",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f28547d5cbd6bc26411de9806099ad4833eea36b.1920x1080.jpg?t=1768295345",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_80e873fa9f710e63c87f819582238da281ca20b4.1920x1080.jpg?t=1768295345",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_3251a1166b7a6c4d50c955a6b3987d2cbcd9a66d.1920x1080.jpg?t=1768295345"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f777ffd192373ef00a5d863436b521380bbbee37.1920x1080.jpg?t=1796653695",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f7faf1d663763b3a37ec51f9a3a0e1ee7c55c2ab.1920x1080.jpg?t=1796653695",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_f28547d5cbd6bc26411de9806099ad4833eea36b.1920x1080.jpg?t=1796653695",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_80e873fa9f710e63c87f819582238da281ca20b4.1920x1080.jpg?t=1796653695",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863640/ss_3251a1166b7a6c4d50c955a6b3987d2cbcd9a66d.1920x1080.jpg?t=1796653695"
       ],
       "trailers": [
         "https://video.akamai.steamstatic.com/store_trailers/2863640/884576/e68c8db8f3fe499da19b454026aa830e113852ab/1750820773/hls_264_master.m3u8?t=1746712447",
