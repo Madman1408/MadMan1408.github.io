@@ -5,7 +5,7 @@
     "ownGames": 228,
     "familyGames": 0,
     "hasFamilyGames": false,
-    "lastUpdated": "14.12.2026 11:50"
+    "lastUpdated": "15.12.2026 17:53"
   },
   "games": [
     {
@@ -893,7 +893,7 @@
       "steamProgress": {
         "owned": true,
         "playtimeHours": 12.9,
-        "playtime2WeeksHours": 9.8,
+        "playtime2WeeksHours": 6.4,
         "lastPlayed": "",
         "lastPlayedTs": 0,
         "unlockedCount": 19,
