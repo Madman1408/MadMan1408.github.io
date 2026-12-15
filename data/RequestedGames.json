@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "15.12.2026 17:53",
+    "lastUpdated": "15.12.2026 23:48",
     "isOnlineBtnVisible": true,
     "showRandomBtn": false,
     "randomExcludeStreamer": false,
@@ -306,8 +306,8 @@
         "lastPlayed": "",
         "lastPlayedTs": 0,
         "unlockedCount": 9,
-        "totalCount": 41,
-        "percent": 22,
+        "totalCount": 51,
+        "percent": 18,
         "recentAchievements": [
           {
             "apiName": "CompleteWar",
