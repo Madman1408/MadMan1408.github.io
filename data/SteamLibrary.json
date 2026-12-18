@@ -5,7 +5,7 @@
     "ownGames": 228,
     "familyGames": 0,
     "hasFamilyGames": false,
-    "lastUpdated": "18.12.2026 02:02"
+    "lastUpdated": "19.12.2026 01:57"
   },
   "games": [
     {
@@ -783,6 +783,63 @@
       }
     },
     {
+      "steamAppId": "220240",
+      "title": "Far Cry 3",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/library_600x900_2x.jpg?t=1785282057",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/c725e382eb20773deeba54cd172e163b0fa41387/library_hero_2x.jpg?t=1785282057",
+      "overview": "Примерьте на себя роль Джейсона Броди, застрявшего на островах Рук. Исследуйте тропический открытый мир, где царит беззаконие. Используйте мощный арсенал оружия для спасения друзей и побега из этой обители безумия в знаменитом напряженном шутере от первого лица.",
+      "isFamily": false,
+      "familyOwner": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 14,
+        "playtime2WeeksHours": 5.1,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 21,
+        "totalCount": 44,
+        "percent": 48,
+        "recentAchievements": [
+          {
+            "apiName": "FarCry3_Ach_12",
+            "name": "Отличное путешествие",
+            "desc": "Посетите финальную церемонию.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/1da89c1e8ef362418051bbf1e79945a5b8f740f8.jpg",
+            "unlockTime": 1797590454
+          },
+          {
+            "apiName": "FarCry3_Ach_11",
+            "name": "Ночь покера",
+            "desc": "Выиграйте в покер.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/995b304fcab1e909752b70c05a4ba22bcfa1ba43.jpg",
+            "unlockTime": 1797588230
+          },
+          {
+            "apiName": "FarCry3_Ach_10",
+            "name": "Глубокое прикрытие",
+            "desc": "Сохраните прикрытие во время допроса.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/57f79876f1fcb3969a70f049e3d201145ddac16f.jpg",
+            "unlockTime": 1796985576
+          },
+          {
+            "apiName": "FarCry3_Ach_34",
+            "name": "Обмен рецептами",
+            "desc": "Создайте 25 снадобий.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/3f16069f7db29d9eea1f70c5f357c464ce234d37.jpg",
+            "unlockTime": 1796982692
+          },
+          {
+            "apiName": "FarCry3_Ach_9",
+            "name": "Выше воздушного змея",
+            "desc": "Доберитесь до Южного острова.",
+            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/f19f5321958e4b951a935282419d13e859522e81.jpg",
+            "unlockTime": 1796725347
+          }
+        ]
+      }
+    },
+    {
       "steamAppId": "374320",
       "title": "DARK SOULS™ III",
       "year": "",
@@ -879,63 +936,6 @@
         "totalCount": 0,
         "percent": 0,
         "recentAchievements": []
-      }
-    },
-    {
-      "steamAppId": "220240",
-      "title": "Far Cry 3",
-      "year": "",
-      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/library_600x900_2x.jpg?t=1785282057",
-      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220240/c725e382eb20773deeba54cd172e163b0fa41387/library_hero_2x.jpg?t=1785282057",
-      "overview": "Примерьте на себя роль Джейсона Броди, застрявшего на островах Рук. Исследуйте тропический открытый мир, где царит беззаконие. Используйте мощный арсенал оружия для спасения друзей и побега из этой обители безумия в знаменитом напряженном шутере от первого лица.",
-      "isFamily": false,
-      "familyOwner": "",
-      "steamProgress": {
-        "owned": true,
-        "playtimeHours": 12.9,
-        "playtime2WeeksHours": 6.4,
-        "lastPlayed": "",
-        "lastPlayedTs": 0,
-        "unlockedCount": 19,
-        "totalCount": 44,
-        "percent": 43,
-        "recentAchievements": [
-          {
-            "apiName": "FarCry3_Ach_10",
-            "name": "Глубокое прикрытие",
-            "desc": "Сохраните прикрытие во время допроса.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/57f79876f1fcb3969a70f049e3d201145ddac16f.jpg",
-            "unlockTime": 1796985576
-          },
-          {
-            "apiName": "FarCry3_Ach_34",
-            "name": "Обмен рецептами",
-            "desc": "Создайте 25 снадобий.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/3f16069f7db29d9eea1f70c5f357c464ce234d37.jpg",
-            "unlockTime": 1796982692
-          },
-          {
-            "apiName": "FarCry3_Ach_9",
-            "name": "Выше воздушного змея",
-            "desc": "Доберитесь до Южного острова.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/f19f5321958e4b951a935282419d13e859522e81.jpg",
-            "unlockTime": 1796725347
-          },
-          {
-            "apiName": "FarCry3_Ach_16",
-            "name": "Прожигатель денег",
-            "desc": "Потратьте в магазине 5 000$.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/40b541f4a1303e626fa66afcfabf4a0654a4e351.jpg",
-            "unlockTime": 1796724230
-          },
-          {
-            "apiName": "FarCry3_Ach_8",
-            "name": "Привычная работа",
-            "desc": "Переживете атаку Васа.",
-            "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/220240/b82281c54dc969d10b0e55c869e50caf0c4c7158.jpg",
-            "unlockTime": 1796723824
-          }
-        ]
       }
     },
     {
