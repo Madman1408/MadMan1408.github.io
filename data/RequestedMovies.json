@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "13.12.2026 22:41",
+    "lastUpdated": "20.12.2026 13:50",
     "isOnlineBtnVisible": true,
     "showRandomBtn": true,
     "randomExcludeStreamer": false,
@@ -53,7 +53,7 @@
         "photo": "https://image.tmdb.org/t/p/w185/h4P3b9XgclNpRr4TDCyBzdAe9C5.jpg"
       },
       "trailer": "https://www.youtube.com/watch?v=hDNR4CxYtls",
-      "ageRating": "PG-13",
+      "ageRating": "PG",
       "keywords": "isolation, atomic bomb, bunker, shelter, lighthearted",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a8a6aa04-03ef-40e5-aae6-a8a1580e9d8c-profile_image-600x600.png",
       "collection": "",
@@ -454,7 +454,7 @@
         },
         {
           "name": "Марго Стилли",
-          "photo": "https://image.tmdb.org/t/p/w185/nUuhYYiKp1Ii0S25PqSxQjfYKMk.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/haQLm9m8qrJyMKuKhgW5pkzN3PZ.jpg"
         },
         {
           "name": "Courtney Taylor-Taylor",
@@ -1031,19 +1031,19 @@
       "frames": [
         "https://image.tmdb.org/t/p/w1280/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
         "https://image.tmdb.org/t/p/w1280/pmwImNPFtRlXAkovmJ2MCX6f7KY.jpg",
+        "https://image.tmdb.org/t/p/w1280/wQtkJ2uAz26HexoM6NfaXA3S3ho.jpg",
         "https://image.tmdb.org/t/p/w1280/wkYziD3d2hvg8BQXwNJayxaPL3x.jpg",
         "https://image.tmdb.org/t/p/w1280/aw7NUGTDm0zZNHE50sBpNtvFjqA.jpg",
         "https://image.tmdb.org/t/p/w1280/pkKUjRqbA34wE2urUrn96ReFGM.jpg",
         "https://image.tmdb.org/t/p/w1280/iYQ8rWvbJ9cDnmqGaK23TYqZPKn.jpg",
         "https://image.tmdb.org/t/p/w1280/5T1qQuMM5hGYPfSuBHQpV83GYyb.jpg",
         "https://image.tmdb.org/t/p/w1280/3rfGBdNJRJTNETuBuqrDp9lqEyv.jpg",
+        "https://image.tmdb.org/t/p/w1280/kcZREw61J6AfR4gBmDPNA48NkPu.jpg",
         "https://image.tmdb.org/t/p/w1280/yajM2akz8QKOx0RdvN6OYaxe3GN.jpg",
         "https://image.tmdb.org/t/p/w1280/o7XHctO2t4fIdzch8v8ApNaJMcX.jpg",
         "https://image.tmdb.org/t/p/w1280/7hA2wJh9vfasPSkgurtQh33zLYd.jpg",
         "https://image.tmdb.org/t/p/w1280/7XcKiSqCJFLtR12J0j0BvNZ96qj.jpg",
-        "https://image.tmdb.org/t/p/w1280/w3wpaYwt5h4kiJEvjQ02V95OxNF.jpg",
-        "https://image.tmdb.org/t/p/w1280/kcZREw61J6AfR4gBmDPNA48NkPu.jpg",
-        "https://image.tmdb.org/t/p/w1280/zATchKRI1xbDdaUrLeu4jBx7plN.jpg"
+        "https://image.tmdb.org/t/p/w1280/w3wpaYwt5h4kiJEvjQ02V95OxNF.jpg"
       ]
     },
     {
@@ -1285,7 +1285,7 @@
       "type": "Сериал",
       "runtime": "1 ч",
       "genres": "комедия",
-      "studios": "🟢 Sandollar Productions",
+      "studios": "🟢 Don Mischer Productions, 🟢 Sandollar Television",
       "budget": "0 $",
       "revenue": "0 $",
       "tmdbRating": "10.0",
@@ -1712,7 +1712,7 @@
         },
         {
           "name": "Мадонна",
-          "photo": "https://image.tmdb.org/t/p/w185/8XtGxpB4z428QDgwKlFYPktYHFC.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/9x6yiKyf0LGdZACxAnMPVdC7UGu.jpg"
         },
         {
           "name": "Антонио Бандерас",
@@ -1895,8 +1895,8 @@
       "episodes": 40,
       "frames": [
         "https://image.tmdb.org/t/p/w1280/41f6mmiCK1CQomZtwgDbaFNHisT.jpg",
-        "https://image.tmdb.org/t/p/w1280/4SlPS2r7GTAgOLYoPfX609Gw4DK.jpg",
-        "https://image.tmdb.org/t/p/w1280/ijoqxxtPkXZScbE1Bh0I6YT5yzB.jpg"
+        "https://image.tmdb.org/t/p/w1280/ijoqxxtPkXZScbE1Bh0I6YT5yzB.jpg",
+        "https://image.tmdb.org/t/p/w1280/4SlPS2r7GTAgOLYoPfX609Gw4DK.jpg"
       ]
     },
     {
@@ -3397,7 +3397,7 @@
       "studios": "🟢 Guntzelman-Sullivan-Marshall Productions, 🟢 Warner Bros. Television",
       "budget": "0 $",
       "revenue": "0 $",
-      "tmdbRating": "6.5",
+      "tmdbRating": "6.6",
       "overview": "Сериал показывает жизнь вымышленной семьи Сиверов, которые проживают на Лонг-Айленде в Нью-Йорке. Д-р Джейсон — психиатр, работает дома, потому что его жена, Мэгги Мэлоун, работает репортером. Джейсон должен взять на себя всю заботу о детях.",
       "poster": "https://image.tmdb.org/t/p/w500/dhzttMAkFTFAax2CTBAql1CaaXB.jpg",
       "tagline": "",
@@ -3492,7 +3492,7 @@
         },
         {
           "name": "Theodor Loos",
-          "photo": "https://image.tmdb.org/t/p/w185/4NYdHddN0cg4598XOsRXiFlwulg.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/gBi495LXPOdQFxdItDcGIjUOT6t.jpg"
         },
         {
           "name": "Fritz Rasp",
@@ -4016,7 +4016,7 @@
         "photo": "https://image.tmdb.org/t/p/w185/lPYDQ5LYNJ12rJZENtyASmVZ1Ql.jpg"
       },
       "trailer": "https://www.youtube.com/watch?v=QWgvv-slfj4",
-      "ageRating": "16+",
+      "ageRating": "12+",
       "keywords": "mission, monster, halloween, haunted house, neighbor",
       "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1dbf6029-67b7-4508-a0d3-f6f833c3ff3f-profile_image-600x600.png",
       "collection": "",
