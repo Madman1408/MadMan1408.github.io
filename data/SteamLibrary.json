@@ -1,11 +1,11 @@
 {
   "_metadata_": {
     "streamer": "MadMan1408",
-    "totalGames": 228,
-    "ownGames": 228,
+    "totalGames": 230,
+    "ownGames": 230,
     "familyGames": 0,
     "hasFamilyGames": false,
-    "lastUpdated": "25.12.2026 02:50"
+    "lastUpdated": "26.12.2026 02:51"
   },
   "games": [
     {
@@ -794,7 +794,7 @@
       "steamProgress": {
         "owned": true,
         "playtimeHours": 14,
-        "playtime2WeeksHours": 2.7,
+        "playtime2WeeksHours": 1,
         "lastPlayed": "",
         "lastPlayedTs": 0,
         "unlockedCount": 21,
@@ -3686,6 +3686,27 @@
       }
     },
     {
+      "steamAppId": "5020310",
+      "title": "Dub Together",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020310/1210897844406fbfb3accd994b879fbc33b1844b/library_capsule_2x.jpg?t=1797427119",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020310/97545f4763437843ce7e6b558e32942d88cd0836/library_hero_2x.jpg?t=1797427119",
+      "overview": "Up to 15 players redub video clips and give them a whole new meaning. You record the scene, then watch every result together and vote. With voice effects, a built-in clip editor and live voting from your Twitch chat.",
+      "isFamily": false,
+      "familyOwner": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 0,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 0,
+        "totalCount": 0,
+        "percent": 0,
+        "recentAchievements": []
+      }
+    },
+    {
       "steamAppId": "249050",
       "title": "Dungeon of the ENDLESS™",
       "year": "",
@@ -4763,6 +4784,27 @@
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206610/library_600x900_2x.jpg?t=1772704226",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206610/library_hero.jpg?t=1772704226",
       "overview": "Rubber Bandits — это преступно весёлая игра с мультиплеером до 4 игроков. Выбирайте один из 8 режимов, грабьте, деритесь и попытайтесь раньше всех прийти к финишной прямой с самой большой добычей.",
+      "isFamily": false,
+      "familyOwner": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 0,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 0,
+        "totalCount": 0,
+        "percent": 0,
+        "recentAchievements": []
+      }
+    },
+    {
+      "steamAppId": "4954910",
+      "title": "Scam With Your Friends",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/b1e36948fff77702263fd13feea77d312ae3035f/library_capsule_2x.jpg?t=1796334545",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/1a7f9b6e9c5ab416ddf25a480aa78eb5612984fc/library_hero_2x.jpg?t=1796334545",
+      "overview": "Управляйте call-центром мошенников с друзьями. Используйте всё более абсурдные планы для развода ИИ абонентов на их денежные сбережения. Достигните суточной нормы, наводите хаос в офисе и выживите жесткую оценку результатов от своего яростного босса.",
       "isFamily": false,
       "familyOwner": "",
       "steamProgress": {
