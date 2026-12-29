@@ -1,11 +1,11 @@
 {
   "_metadata_": {
     "streamer": "MadMan1408",
-    "totalGames": 230,
-    "ownGames": 230,
+    "totalGames": 232,
+    "ownGames": 232,
     "familyGames": 0,
     "hasFamilyGames": false,
-    "lastUpdated": "28.12.2026 02:14"
+    "lastUpdated": "29.12.2026 05:51"
   },
   "games": [
     {
@@ -3644,6 +3644,27 @@
       }
     },
     {
+      "steamAppId": "1803140",
+      "title": "Deer & Boy",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803140/aa3c86087c4d13e7fd0900a4cbfdad145a9d616e/library_capsule_2x.jpg?t=1784714117",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1803140/5c3117f00e903c4e757e2e9a8404bf4a8c5fae88/library_hero_2x.jpg?t=1784714117",
+      "overview": "Мальчик-беглец встречает заблудившегося олененка, и вместе они исследуют тихий, но опасный мир. Решайте головоломки, преодолевайте препятствия и ускользайте от угроз, пока олень набирает силу. То, что не под силу одному, становится возможным вместе.",
+      "isFamily": false,
+      "familyOwner": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 0,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 0,
+        "totalCount": 0,
+        "percent": 0,
+        "recentAchievements": []
+      }
+    },
+    {
       "steamAppId": "214340",
       "title": "Deponia",
       "year": "",
@@ -5141,6 +5162,27 @@
       "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35700/library_600x900_2x.jpg?t=1793622545",
       "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35700/library_hero_2x.jpg?t=1793622545",
       "overview": "Three Heroes make their way through dangers untold in a fairytale world of great castles and strange machinery, featuring physics-based puzzles, beautiful sights and online and local co-op.",
+      "isFamily": false,
+      "familyOwner": "",
+      "steamProgress": {
+        "owned": true,
+        "playtimeHours": 0,
+        "playtime2WeeksHours": 0,
+        "lastPlayed": "",
+        "lastPlayedTs": 0,
+        "unlockedCount": 0,
+        "totalCount": 0,
+        "percent": 0,
+        "recentAchievements": []
+      }
+    },
+    {
+      "steamAppId": "2891020",
+      "title": "Undusted: Letters from the Past",
+      "year": "",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2891020/d12120a5de6ef7e6a8c63fb2879f70c658545fd8/library_600x900_2x.jpg?t=1789740108",
+      "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2891020/15aee9c5cdb440134cfb69bfe560685b827a60f0/library_hero_2x.jpg?t=1789740108",
+      "overview": "Undusted: Letters from the Past — это казуальная игра, в которой вы чистите и приводите в порядок забытые вещи. Что найдёт Адора, вернувшись в свой давно покинутый дом? Графика и звуковые эффекты — услада для глаз и ушей. Прекрасный способ успокоить нервы.",
       "isFamily": false,
       "familyOwner": "",
       "steamProgress": {
